@@ -1,5 +1,5 @@
 {
- "_note": "Release-day job for gaia-dr4-planet-yield. File as compete/gaia-dr4-planets/job.json on 2026-12-02 (any time after 03:30 UTC: the job sleeps until 11:30 UTC if started up to 8 h early), set workdir to an empty folder of that run, and drop this _note.",
+ "_note": "Release-day job for gaia-dr4-planet-yield (planets v0.1.0 + brown dwarfs v0.2.0). File as compete/gaia-dr4-planets/job.json on 2026-12-02 (any time after 03:30 UTC: the jobs sleep until 11:30 UTC if started up to 8 h early), set workdir to an empty folder of that run, and drop this _note.",
  "name": "gaia-dr4-planets-v1",
  "kind": "compete",
  "workdir": "<an empty folder in the DR4-day run>",
@@ -9,8 +9,9 @@
   "python -c \"import os,shutil; [shutil.copy2(os.path.join('/tmp/p', f), '/work/' + f) for f in os.listdir('/tmp/p') if f.endswith(('.py', '.csv', '.md'))]\""
  ],
  "run": [
-  "python -m unittest -v test_planetgrade test_job_planets",
-  "python job_planets.py --data-dir /data --out-dir /out"
+  "python -m unittest -v test_planetgrade test_job_planets test_bdgrade test_job_bd",
+  "python job_planets.py --data-dir /data --out-dir /out",
+  "python job_bd.py --data-dir /data --out-dir /out"
  ],
  "network": true,
  "data_urls": [],
