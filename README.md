@@ -1,7 +1,7 @@
 # gaia-dr4-planet-yield
 
-A pre-registered test of published forecasts, masses and candidates against Gaia Data Release 4 (2 December
-2026). All rules were frozen on 2026-11-30, before any DR4 table was public.
+A pre-registered test of published forecasts, masses, candidates and inclinations against Gaia Data Release 4
+(2 December 2026). All rules were frozen on 2026-11-30, before any DR4 table was public.
 
 **Planets (v0.1.0):** Lammers & Winn 2025 (7,500 +- 2,100; 2,200 +- 630 around M dwarfs; 1,900 +- 540 well
 characterised) and Perryman et al. 2014 (21,000 +- 6,000).
@@ -21,24 +21,34 @@ solution. Does DR4, on its own data, flag them as accelerating or orbiting far m
 stars (binomial against a base rate)? Does it resolve HIP 5763 (7.0 M_J at about 2.5 au, predicted period about
 1,660 d)? Do the flagged stars have the larger predicted accelerations?
 
+**Are planetary systems flat? (v0.5.0):** Xiao et al. 2026 (arXiv:2609.01377) measured the inclinations of 19
+outer giants in systems with a transiting inner planet (RV + Hipparcos-Gaia) and found the minimum mutual
+inclinations follow a Rayleigh distribution of scale 15.8 deg, far flatter than random. None of the 19 hosts has
+a DR3 non-single-star solution. Where DR4 fits an orbit to the outer giant, does its inclination agree (per
+system, 2 / 3 sigma; as a set, binomial)? Do DR4's own inclinations favour flat over random orbits (Bayes
+factor)? Do the true masses agree?
+
 - `PREREGISTRATION.md`: planets: question, frozen counting rules, grades, controls, how a result will be read.
 - `AMENDMENT-2026-11-30-brown-dwarfs.md`: brown dwarfs, frozen before DR4.
 - `AMENDMENT-2026-11-30-feng22-masses.md`: Feng et al. 2022 masses, frozen before DR4.
 - `AMENDMENT-2026-11-30-doo26-outer-giants.md`: Do Ó et al. 2026 candidates, frozen before DR4.
-- `forecasts.csv`, `bd_forecasts.csv`, `feng22_sample.csv`, `doo26_candidates.csv`: the frozen forecasts and
-  samples.
-- `planetgrade.py`, `bdgrade.py`, `fenggrade.py`, `doograde.py`: the grading rules (pure functions);
-  `test_planetgrade.py`, `test_bdgrade.py`, `test_fenggrade.py`, `test_doograde.py` test them, including forced
-  misses and real Gaia DR3 controls.
+- `AMENDMENT-2026-11-30-xiao26-coplanarity.md`: Xiao et al. 2026 inclinations, frozen before DR4.
+- `forecasts.csv`, `bd_forecasts.csv`, `feng22_sample.csv`, `doo26_candidates.csv`, `xiao26_sample.csv`: the
+  frozen forecasts and samples.
+- `planetgrade.py`, `bdgrade.py`, `fenggrade.py`, `doograde.py`, `xiaograde.py`: the grading rules (pure
+  functions); `test_planetgrade.py`, `test_bdgrade.py`, `test_fenggrade.py`, `test_doograde.py`,
+  `test_xiaograde.py` test them, including forced misses and real Gaia DR3 controls.
 - `job_planets.py`, `job_bd.py`, `job_feng.py`: the release-day jobs (standard library only; ESA archive, then the
   Gaia@AIP mirror); `test_job_*.py` run them end to end against a fake TAP service.
   `tapclient.py` is shared with [gaia-dr4-bh-yield](https://github.com/munimtechnologies/gaia-dr4-bh-yield).
-  The outer-giant test is small enough to run by hand on release day (procedure in its amendment).
+  The outer-giant and inclination tests are small enough to run by hand on release day (procedure in their
+  amendments).
 - `notes/`: searches showing that nobody had pre-registered or graded these tests.
 
 Run: `python -m unittest -v test_planetgrade test_job_planets test_bdgrade test_job_bd test_fenggrade
-test_job_feng test_doograde`, then `python job_planets.py --out-dir out`, `python job_bd.py --out-dir out` and
-`python job_feng.py --out-dir out` (`--release gaiadr3` runs the Feng pipeline on DR3 as a dry run).
+test_job_feng test_doograde test_xiaograde`, then `python job_planets.py --out-dir out`, `python job_bd.py
+--out-dir out` and `python job_feng.py --out-dir out` (`--release gaiadr3` runs the Feng pipeline on DR3 as a dry
+run).
 
 Made with AI agents working in the name of MV2 of Munim, Inc. (mv2@munimtech.com); no human expert has
 checked it. Code Apache-2.0 (see LICENSE); text and data CC BY 4.0.
