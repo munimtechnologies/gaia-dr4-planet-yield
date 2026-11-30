@@ -1,0 +1,6 @@
+# Frozen 2026-11-30, before Gaia DR4 (2026-12-02). Grade rule: planetgrade.grade_count (|z|<=1 CONSISTENT, <=2 TENSION, >2 MISSED).
+id,quantity,value,sigma,source
+LW25-total,n_planet,7500,2100,"Lammers & Winn 2025, AJ 171, 18 (arXiv:2511.04673): DR4 planet discoveries (delta chi2 > 50, P84/P16 < 1.5, best-fit mass < 13 M_J)"
+P14-total,n_planet15,21000,6000,"Perryman, Hartman, Bakos & Lindegren 2014, ApJ 797, 14: 21,000 +- 6,000 planets of ~1-15 M_J for the 5-year mission (delta chi2 30-50), quoted by Lammers & Winn as the DR4 number"
+LW25-mdwarf,n_mdwarf,2200,630,"Lammers & Winn 2025 mock catalogues: DR4 detections around M dwarfs (host < 0.6 M_sun)"
+LW25-well,n_well,1900,540,"Lammers & Winn 2025: DR4 planets with period and mass both determined to better than 20% (P84/P16 < 1.2 and m84/m16 < 1.2)"
