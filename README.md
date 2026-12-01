@@ -28,27 +28,33 @@ a DR3 non-single-star solution. Where DR4 fits an orbit to the outer giant, does
 system, 2 / 3 sigma; as a set, binomial)? Do DR4's own inclinations favour flat over random orbits (Bayes
 factor)? Do the true masses agree?
 
+**Every DR4 orbit table (v0.6.0, rules unchanged):** DR4 also publishes orbits in `nss_multiple_orbits` (solutions
+with more than two bodies) and bright-star `_supp` tables. The three Hipparcos-Gaia tests now read all of them,
+split multiple-orbit rows into their orbits, match DR3 to DR4 by nearest neighbour, and run as one job
+(`job_hg.py`) including the Do Ó control. Without this, an orbit DR4 put in another table would have been graded
+"not seen". DPAC's own exoplanet tables are reported next to the grades.
+
 - `PREREGISTRATION.md`: planets: question, frozen counting rules, grades, controls, how a result will be read.
 - `AMENDMENT-2026-11-30-brown-dwarfs.md`: brown dwarfs, frozen before DR4.
 - `AMENDMENT-2026-11-30-feng22-masses.md`: Feng et al. 2022 masses, frozen before DR4.
 - `AMENDMENT-2026-11-30-doo26-outer-giants.md`: Do Ó et al. 2026 candidates, frozen before DR4.
 - `AMENDMENT-2026-11-30-xiao26-coplanarity.md`: Xiao et al. 2026 inclinations, frozen before DR4.
-- `forecasts.csv`, `bd_forecasts.csv`, `feng22_sample.csv`, `doo26_candidates.csv`, `xiao26_sample.csv`: the
-  frozen forecasts and samples.
+- `AMENDMENT-2026-11-30-v0.6.0-dr4-tables.md`: the full DR4 table set and the combined job, frozen before DR4.
+- `forecasts.csv`, `bd_forecasts.csv`, `feng22_sample.csv`, `doo26_candidates.csv`, `xiao26_sample.csv`,
+  `known_planets_doo26.csv`: the frozen forecasts, samples and known-planet periods.
 - `planetgrade.py`, `bdgrade.py`, `fenggrade.py`, `doograde.py`, `xiaograde.py`: the grading rules (pure
-  functions); `test_planetgrade.py`, `test_bdgrade.py`, `test_fenggrade.py`, `test_doograde.py`,
-  `test_xiaograde.py` test them, including forced misses and real Gaia DR3 controls.
-- `job_planets.py`, `job_bd.py`, `job_feng.py`: the release-day jobs (standard library only; ESA archive, then the
-  Gaia@AIP mirror); `test_job_*.py` run them end to end against a fake TAP service.
+  functions); `dr4tables.py`: which DR4 tables are read and how a row becomes orbits. `test_*.py` test them,
+  including forced misses and real Gaia DR3 controls.
+- `job_planets.py`, `job_bd.py`, `job_feng.py`, `job_hg.py`: the release-day jobs (standard library only; ESA
+  archive, then the Gaia@AIP mirror); `test_job_*.py` run them end to end against a fake TAP service.
   `tapclient.py` is shared with [gaia-dr4-bh-yield](https://github.com/munimtechnologies/gaia-dr4-bh-yield).
-  The outer-giant and inclination tests are small enough to run by hand on release day (procedure in their
-  amendments).
-- `notes/`: searches showing that nobody had pre-registered or graded these tests.
+- `dr4day/`: the release-day compute job and the by-hand fallback queries.
+- `notes/`: searches showing that nobody had pre-registered or graded these tests, and the DR4 table list used.
 
-Run: `python -m unittest -v test_planetgrade test_job_planets test_bdgrade test_job_bd test_fenggrade
-test_job_feng test_doograde test_xiaograde`, then `python job_planets.py --out-dir out`, `python job_bd.py
---out-dir out` and `python job_feng.py --out-dir out` (`--release gaiadr3` runs the Feng pipeline on DR3 as a dry
-run).
+Run: `python -m unittest -v test_dr4tables test_job_hg test_planetgrade test_job_planets test_bdgrade test_job_bd
+test_fenggrade test_job_feng test_doograde test_xiaograde`, then `python job_hg.py --out-dir out`,
+`python job_feng.py --out-dir out`, `python job_planets.py --out-dir out` and `python job_bd.py --out-dir out`
+(`--release gaiadr3` runs the Feng and combined pipelines on DR3 as a dry run).
 
 Made with AI agents working in the name of MV2 of Munim, Inc. (mv2@munimtech.com); no human expert has
 checked it. Code Apache-2.0 (see LICENSE); text and data CC BY 4.0.
