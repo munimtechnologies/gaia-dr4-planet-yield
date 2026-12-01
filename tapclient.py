@@ -15,6 +15,12 @@ anonymous asynchronous jobs are aborted after about a minute, and asynchronous j
   * full-table scans are split into source_id ranges (query_chunked) so that each piece is short.
 The selection logic of the ADQL is never changed; chunking only adds a source_id range to the WHERE clause.
 
+v0.3 (2026-12-01, before DR4; AMENDMENT-2026-12-01-dr4-column-names.md): DR4 renames nss_solution_type to
+solution_type and goodness_of_fit to gof (ESA draft data model). query() now (1) adds DR3-named alias rows to
+TAP_SCHEMA.columns answers when only the DR4 name exists and remembers the active renames (ACTIVE), (2) rewrites
+DR3 names in later ADQL to the DR4 names (keeping the DR3 name as the column header), and (3) adds the DR3 name to
+every result row that has only the DR4 name. All of it is logged. Nothing changes if DR4 keeps the DR3 names.
+
 Made with AI agents working in MV2's name.
 """
 import csv
@@ -25,7 +31,9 @@ import time
 import urllib.parse
 import urllib.request
 
-UA = "mv2-gaia-dr4/0.2 (research; Munim, Inc.; mv2@munimtech.com)"
+import dr4names
+
+UA = "mv2-gaia-dr4/0.3 (research; Munim, Inc.; mv2@munimtech.com)"
 # Row counts at which a synchronous reply may have been cut by a server cap (ESA: 2,000 rows for slow anonymous
 # queries); such a reply is re-run asynchronously. Any other count is taken as complete.
 SYNC_CAPS = (1000, 2000, 5000, 10000, 50000, 100000)
@@ -34,6 +42,7 @@ ASYNC_FORMATS = ("csv", "json")
 # split a table into sky regions; each piece is a short, indexed query.
 SOURCE_ID_MAX = 6917529027641081856
 LOG = []
+ACTIVE = {}   # DR3 column name -> DR4 column name, filled from the first TAP_SCHEMA.columns answer that shows it
 
 
 def _now():
@@ -120,7 +129,7 @@ def run_async(endpoint, adql, fmt="csv", max_wait=5400, poll=15, timeout=300, op
                  timeout)[1]
 
 
-def query(endpoint, adql, opener=urllib.request.urlopen, sleep=time.sleep, sync_timeout=600, max_wait=5400):
+def _query_raw(endpoint, adql, opener, sleep, sync_timeout, max_wait):
     """Rows for one ADQL query at one endpoint: sync first, async (CSV, then JSON) if sync fails or may be cut."""
     t0 = time.time()
     mode = "sync"
@@ -149,6 +158,22 @@ def query(endpoint, adql, opener=urllib.request.urlopen, sleep=time.sleep, sync_
     LOG.append({"at": _now(), "endpoint": endpoint, "mode": mode, "rows": len(rows),
                 "seconds": round(time.time() - t0, 1), "adql": adql[:1500]})
     return rows
+
+
+def query(endpoint, adql, opener=urllib.request.urlopen, sleep=time.sleep, sync_timeout=600, max_wait=5400):
+    """_query_raw plus the DR4 column-name adapter (dr4names): schema answers get DR3-named alias rows, later ADQL
+    is rewritten for the active renames, and every result row also carries the DR3 names."""
+    sent = dr4names.rewrite_adql(adql, ACTIVE)
+    if sent != adql:
+        LOG.append({"at": _now(), "dr4_names_rewrite": True, "adql_frozen": adql[:600], "adql_sent": sent[:600]})
+    rows = _query_raw(endpoint, sent, opener, sleep, sync_timeout, max_wait)
+    if dr4names.is_schema_query(adql):
+        rows, active = dr4names.augment_schema_rows(rows)
+        if active:
+            ACTIVE.update(active)
+            LOG.append({"at": _now(), "endpoint": endpoint, "dr4_names_active": dict(active)})
+        return rows
+    return [dr4names.alias_row(r) for r in rows]
 
 
 def query_any(endpoints, adql, **kw):

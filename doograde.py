@@ -11,12 +11,18 @@ H1  count of candidates with a DR4 astrometric non-single-star solution vs a mat
 H2  HIP 5763: mass from a DR4 astrometric orbit vs the published 7.0 (+1.6/-1.3) M_J.
 H3  do the flagged candidates have larger predicted accelerations than the unflagged (Mann-Whitney, permutation)?
 
+v0.7.0 (2026-12-01, before DR4; AMENDMENT-2026-12-01-dr4-column-names.md): is_acceleration now uses
+dr4names.is_acceleration_type. DR3 types (Acceleration7, Acceleration9) count exactly as before; the DR4 draft
+data model's acceleration-table type Jerk (acceleration plus its time derivative) also counts; variability-induced
+movers (VIMA2, VIMA4) do not. The rule is applied the same way to the candidates and to the control stars.
+
 Standard library only. Made with AI agents working in MV2's name.
 """
 import csv
 import math
 import random
 
+from dr4names import is_acceleration_type
 from fenggrade import MJ_MSUN, YEAR_D, num, is_astrometric, thiele_innes_a0_inc, m2_from_a0, SIGMA_FLOOR, \
     SIGMA_DR4_DEFAULT
 
@@ -55,7 +61,7 @@ def predicted_orbit(m_mj, a_au, m1_msun, plx_mas):
 
 
 def is_acceleration(sol_type):
-    return "acceleration" in str(sol_type or "").strip().lower()
+    return is_acceleration_type(sol_type)
 
 
 def matches_known(period_d, known_periods):
