@@ -1,0 +1,37 @@
+{
+ "what": "14 Her b from Gaia DR4 (gaiadr4.nss_two_body_orbit, OrbitalAlternative row, source_id 1385293808145621504) and the b-c mutual inclination with the JWST orbit of 14 Her c. Every number below is re-derived by mutinc.py and checked by test_mutinc.py.",
+ "computed": "by hand on 2026-12-02 (no shell on the host that day), then checked by the test before commit",
+ "pre_registered": false,
+ "dr4_row_read": "Gaia@ARI mirror, https://gaia.ari.uni-heidelberg.de/tap/sync, 2026-12-02 ~21:05 UTC (the ESA archive answered HTTP 429)",
+ "inputs": {
+  "jwst_bardalez_gagliuffi_2025": {"b_mode1": {"i": 146.7, "Omega": 197.8, "theta_paper": 32.09},
+                                   "b_mode2": {"i": 32.66, "Omega": 44.69, "theta_paper": 145.0},
+                                   "c": {"i": 116.3, "i_err_lo": 9.167, "i_err_hi": 24.64, "Omega": 205.1, "Omega_err_lo": 10.31, "Omega_err_hi": 7.448},
+                                   "b_mass_mj": 8.9},
+  "rv_rosenthal_2021": {"P": 1766.41, "P_err": 0.67, "K": 89.49, "K_err": 0.65, "e": 0.3674, "omega_star": 23.2, "omega_err": 0.56, "msini_mj": 4.85},
+  "xiao_feng_2025": {"i_b": 147.3, "i_b_err_hi": 2.2, "i_b_err_lo": 2.7, "i_c": 111.9, "psi_bc": 35.3},
+  "mstar_msun": 0.98, "mstar_err": 0.04,
+  "kozai_window_lu_2026": [39.2, 140.7]
+ },
+ "results": {
+  "ti_check": {"a0": 1.095358, "inclination": 137.744, "omega_plus_Omega": 222.565, "omega_minus_Omega": 167.237},
+  "true_mass_mj": 7.2221,
+  "true_mass_err_mj": 0.2862,
+  "mass_from_rv_msini_mj": 7.2125,
+  "k_astrometric_ms": 88.568,
+  "k_ratio_to_rv": 0.98970,
+  "branch": {"omega": 14.9009, "Omega": 207.6643, "omega_minus_rv_deg": 8.2991},
+  "z_period": -1.0739,
+  "z_ecc": -0.7314,
+  "theta_jwst_mode1_reproduced": 30.849,
+  "theta_jwst_mode2_reproduced": 145.976,
+  "theta_dr4_b_jwst_c": 21.538,
+  "theta_dr4_b_other_branch": 105.920,
+  "theta_ic_lo": 30.683,
+  "theta_ic_hi": 3.606,
+  "theta_Oc_lo": 23.706,
+  "theta_Oc_hi": 21.784,
+  "theta_worst_corner": 32.383,
+  "mode2_excluded_sigma": 27.666
+ }
+}
