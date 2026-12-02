@@ -1,0 +1,13 @@
+# Frozen 2026-12-01 before Gaia DR4 (AMENDMENT-2026-12-01-hst-fgs-masses.md). HST/FGS orbital solutions and the
+# minimum masses of the same papers, from the NASA Exoplanet Archive 'ps' table (read 2026-12-01) and, for the
+# ups And nodes and inclination errors, McArthur et al. 2010 as quoted by Wikipedia and Deitrick et al. 2015
+# (arXiv:1411.1059); the HD 202206 B-c mutual inclination (6 +- 2 deg) as quoted from Benedict & Harrison 2017.
+# parallax_dr3_mas: Gaia DR3 via gaiadr3.hipparcos2_best_neighbour (HD 128311: the archive's sy_plx); fallback
+# only, the DR4 orbit's own parallax is used first.
+# CC BY 4.0. Made with AI agents working in MV2's name.
+companion,system,dr3_source_id,fgs_ref,period_d,fgs_inc_deg,fgs_inc_err_deg,fgs_node_deg,fgs_mass_mj,msini_mj,host_mass_msun,parallax_dr3_mas,mutual_with,fgs_mutual_deg,role
+ups And c,ups And,348020482735930112,McArthur et al. 2010 ApJ 715 1203,240.9402,7.868,1.003,236.853,13.98,1.96,1.31,74.19396780666189,ups And d,29.917,flagship
+ups And d,ups And,348020482735930112,McArthur et al. 2010 ApJ 715 1203,1281.507,23.758,1.316,4.073,10.25,4.33,1.31,74.19396780666189,ups And c,29.917,flagship
+HD 202206 B,HD 202206,6832155218215202944,Benedict & Harrison 2017 AJ 153 258,256.33,10.9,0.8,,93.6,17.7,1.07,21.939201623652195,HD 202206 c,6.0,check (low inclination already disfavoured with Gaia DR3 by arXiv:2607.04396)
+HD 202206 c,HD 202206,6832155218215202944,Benedict & Harrison 2017 AJ 153 258,1260.0,7.7,1.1,,17.9,2.3,1.16,21.939201623652195,HD 202206 B,6.0,check (low inclination already disfavoured with Gaia DR3 by arXiv:2607.04396)
+HD 128311 c,HD 128311,1176209886733406592,McArthur et al. 2014 (as listed by the NASA Exoplanet Archive),921.538,55.95,14.553,,3.789,3.125,0.828,61.2111,,,low leverage (FGS inclination near 56 deg; edge-on gives R = 0.82)

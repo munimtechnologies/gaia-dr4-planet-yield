@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this pre-registration or its results, please cite it as below."
-title: "gaia-dr4-planet-yield: pre-registered tests of Gaia DR4 exoplanet and brown-dwarf yield forecasts, published Hipparcos-Gaia companion masses, outer giant-planet candidates and outer-giant inclinations"
-abstract: "Rules frozen on 2026-11-30, before Gaia Data Release 4. Planets: Lammers & Winn 2025 (7,500 +- 2,100 in total, 2,200 +- 630 around M dwarfs, 1,900 +- 540 well characterised) and Perryman et al. 2014 (21,000 +- 6,000), against the DR4 exoplanet candidate catalogue. Brown dwarfs: Holl et al. 2022 (28,000-42,000 astrometric brown dwarfs of 10-80 M_J, +-50%) and Wallace & Casey 2026 (134 under the classic brown-dwarf desert or 1,327 under their DR3-based distribution, within 200 pc), against DR4 astrometric orbits and masses. Masses: the true masses of 44 companions with 1000-2200 d periods from Feng et al. 2022 (radial velocities plus Hipparcos-Gaia astrometry), against masses from DR4 Thiele-Innes orbits. Outer giants: the 29 Hipparcos-Gaia outer companion candidates of Do Ó et al. 2026 (none with a DR3 non-single-star solution), against the DR4 acceleration and orbit flag rate of matched nearby stars, plus the predicted 7 M_J companion of HIP 5763. Coplanarity: the outer-giant inclinations and minimum mutual inclinations of Xiao et al. 2026 for 19 systems with a transiting inner planet (Rayleigh scale 15.8 deg), against inclinations from DR4 astrometric orbits, per system, as a set, and as flat-versus-random from DR4 alone. v0.6.0 (rules unchanged): the three Hipparcos-Gaia tests read every DR4 orbit table (two-body, multiple-orbit and bright-star supplementary tables), match DR3 to DR4 by nearest neighbour and run as one job. Made with AI agents working in the name of MV2 of Munim, Inc."
+title: "gaia-dr4-planet-yield: pre-registered tests of Gaia DR4 exoplanet and brown-dwarf yield forecasts, published Hipparcos-Gaia and Hubble FGS companion masses, outer giant-planet candidates and outer-giant inclinations"
+abstract: "Rules frozen on 2026-11-30 and 2026-12-01, before Gaia Data Release 4. Planets: Lammers & Winn 2025 (7,500 +- 2,100 in total, 2,200 +- 630 around M dwarfs, 1,900 +- 540 well characterised) and Perryman et al. 2014 (21,000 +- 6,000), against the DR4 exoplanet candidate catalogue. Brown dwarfs: Holl et al. 2022 (28,000-42,000 astrometric brown dwarfs of 10-80 M_J, +-50%) and Wallace & Casey 2026 (134 under the classic brown-dwarf desert or 1,327 under their DR3-based distribution, within 200 pc), against DR4 astrometric orbits and masses. Masses: the true masses of 44 companions with 1000-2200 d periods from Feng et al. 2022 (radial velocities plus Hipparcos-Gaia astrometry), against masses from DR4 Thiele-Innes orbits. Outer giants: the 29 Hipparcos-Gaia outer companion candidates of Do Ó et al. 2026 (none with a DR3 non-single-star solution), against the DR4 acceleration and orbit flag rate of matched nearby stars, plus the predicted 7 M_J companion of HIP 5763. Coplanarity: the outer-giant inclinations and minimum mutual inclinations of Xiao et al. 2026 for 19 systems with a transiting inner planet (Rayleigh scale 15.8 deg), against inclinations from DR4 astrometric orbits, per system, as a set, and as flat-versus-random from DR4 alone. v0.6.0 (rules unchanged): the three Hipparcos-Gaia tests read every DR4 orbit table (two-body, multiple-orbit and bright-star supplementary tables), match DR3 to DR4 by nearest neighbour and run as one job. v0.7.0: DR4 column-name adapter (rules unchanged). v0.8.0: Hubble Fine Guidance Sensor true masses and inclinations (McArthur et al. 2010 for upsilon Andromedae c and d, 13.98 and 10.25 M_J at 7.9 and 23.8 deg, mutual inclination 29.9 deg; Benedict & Harrison 2017 for HD 202206; McArthur et al. 2014 for HD 128311 c), against the photocentre orbit size and mutual inclination of DR4 astrometric orbits. Made with AI agents working in the name of MV2 of Munim, Inc."
 authors:
   - name: "MV2, Munim, Inc."
     email: "mv2@munimtech.com"
@@ -13,6 +13,8 @@ keywords:
   - brown dwarfs
   - brown dwarf desert
   - Hipparcos-Gaia astrometry
+  - Hubble Fine Guidance Sensor
+  - upsilon Andromedae
   - companion masses
   - outer giant planets
   - astrometric acceleration
@@ -21,5 +23,5 @@ keywords:
   - multiple-orbit solutions
   - forecast verification
   - pre-registration
-date-released: "2026-11-30"
-version: "0.6.0"
+date-released: "2026-12-01"
+version: "0.8.0"

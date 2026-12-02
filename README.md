@@ -1,7 +1,7 @@
 # gaia-dr4-planet-yield
 
 A pre-registered test of published forecasts, masses, candidates and inclinations against Gaia Data Release 4
-(2 December 2026). All rules were frozen on 2026-11-30, before any DR4 table was public.
+(2 December 2026). All rules were frozen on 2026-11-30 and 2026-12-01, before any DR4 table was public.
 
 **Planets (v0.1.0):** Lammers & Winn 2025 (7,500 +- 2,100; 2,200 +- 630 around M dwarfs; 1,900 +- 540 well
 characterised) and Perryman et al. 2014 (21,000 +- 6,000).
@@ -34,27 +34,40 @@ split multiple-orbit rows into their orbits, match DR3 to DR4 by nearest neighbo
 (`job_hg.py`) including the Do Ó control. Without this, an orbit DR4 put in another table would have been graded
 "not seen". DPAC's own exoplanet tables are reported next to the grades.
 
+**DR4 column names (v0.7.0, rules unchanged):** ESA's draft DR4 data model renames `nss_solution_type` to
+`solution_type` and `goodness_of_fit` to `gof`, and lists Jerk instead of Acceleration solutions; `dr4names.py`
+and `tapclient.py` v0.3 adapt to that, logged, so no DR4 orbit is graded "not seen" because of a column name.
+
+**Hubble's face-on planets (v0.8.0):** HST Fine Guidance Sensor astrometry (McArthur et al. 2010) made upsilon
+Andromedae c and d nearly face-on, 13.98 and 10.25 M_J, with the first measured mutual inclination of two
+exoplanet orbits (29.9 deg). Does Gaia DR4's photocentre orbit have the size that solution predicts (about 1.39 mas
+for d, 0.62 mas for c), or the much smaller one of near edge-on orbits? Same test for HD 202206 (a check: already
+disfavoured with DR3 by arXiv:2607.04396) and HD 128311 c. `job_fgs.py`, `fgsgrade.py`, `fgs_targets.csv`.
+
 - `PREREGISTRATION.md`: planets: question, frozen counting rules, grades, controls, how a result will be read.
 - `AMENDMENT-2026-11-30-brown-dwarfs.md`: brown dwarfs, frozen before DR4.
 - `AMENDMENT-2026-11-30-feng22-masses.md`: Feng et al. 2022 masses, frozen before DR4.
 - `AMENDMENT-2026-11-30-doo26-outer-giants.md`: Do Ó et al. 2026 candidates, frozen before DR4.
 - `AMENDMENT-2026-11-30-xiao26-coplanarity.md`: Xiao et al. 2026 inclinations, frozen before DR4.
 - `AMENDMENT-2026-11-30-v0.6.0-dr4-tables.md`: the full DR4 table set and the combined job, frozen before DR4.
+- `AMENDMENT-2026-12-01-dr4-column-names.md`: the DR4 column-name adapter.
+- `AMENDMENT-2026-12-01-hst-fgs-masses.md`: the Hubble FGS test, frozen before DR4.
 - `forecasts.csv`, `bd_forecasts.csv`, `feng22_sample.csv`, `doo26_candidates.csv`, `xiao26_sample.csv`,
-  `known_planets_doo26.csv`: the frozen forecasts, samples and known-planet periods.
-- `planetgrade.py`, `bdgrade.py`, `fenggrade.py`, `doograde.py`, `xiaograde.py`: the grading rules (pure
-  functions); `dr4tables.py`: which DR4 tables are read and how a row becomes orbits. `test_*.py` test them,
-  including forced misses and real Gaia DR3 controls.
-- `job_planets.py`, `job_bd.py`, `job_feng.py`, `job_hg.py`: the release-day jobs (standard library only; ESA
-  archive, then the Gaia@AIP mirror); `test_job_*.py` run them end to end against a fake TAP service.
+  `known_planets_doo26.csv`, `fgs_targets.csv`: the frozen forecasts, samples and known-planet periods.
+- `planetgrade.py`, `bdgrade.py`, `fenggrade.py`, `doograde.py`, `xiaograde.py`, `fgsgrade.py`: the grading rules
+  (pure functions); `dr4tables.py`: which DR4 tables are read and how a row becomes orbits; `dr4names.py`: DR4
+  column names. `test_*.py` test them, including forced misses and real Gaia DR3 controls.
+- `job_planets.py`, `job_bd.py`, `job_feng.py`, `job_hg.py`, `job_fgs.py`: the release-day jobs (standard library
+  only; ESA archive, then the Gaia@AIP mirror); `test_job_*.py` run them end to end against a fake TAP service.
   `tapclient.py` is shared with [gaia-dr4-bh-yield](https://github.com/munimtechnologies/gaia-dr4-bh-yield).
 - `dr4day/`: the release-day compute job and the by-hand fallback queries.
 - `notes/`: searches showing that nobody had pre-registered or graded these tests, and the DR4 table list used.
 
-Run: `python -m unittest -v test_dr4tables test_job_hg test_planetgrade test_job_planets test_bdgrade test_job_bd
-test_fenggrade test_job_feng test_doograde test_xiaograde`, then `python job_hg.py --out-dir out`,
-`python job_feng.py --out-dir out`, `python job_planets.py --out-dir out` and `python job_bd.py --out-dir out`
-(`--release gaiadr3` runs the Feng and combined pipelines on DR3 as a dry run).
+Run: `python -m unittest -v test_dr4names test_dr4tables test_job_hg test_planetgrade test_job_planets
+test_bdgrade test_job_bd test_fenggrade test_job_feng test_doograde test_xiaograde test_fgsgrade test_job_fgs`,
+then `python job_hg.py --out-dir out`, `python job_fgs.py --out-dir out`, `python job_feng.py --out-dir out`,
+`python job_planets.py --out-dir out` and `python job_bd.py --out-dir out` (`--release gaiadr3` runs the Feng,
+combined and FGS pipelines on DR3 as a dry run).
 
 Made with AI agents working in the name of MV2 of Munim, Inc. (mv2@munimtech.com); no human expert has
 checked it. Code Apache-2.0 (see LICENSE); text and data CC BY 4.0.
