@@ -1,0 +1,4 @@
+label,mass_mj,lower_mj,upper_mj,source
+Do O et al. 2026 prediction (Hipparcos-Gaia proper motions),7.0,5.7,8.6,arXiv:2609.37160 Table 1 (median and 68% interval)
+Gaia DR4 astrometric orbit (this work; dark companion; host 0.75 Msun),7.968,,,results/dr4-by-hand-2026-12-02/hip5763_h2.json
+RUWE-only upper limit (Wallace et al. 2024),29.2,,,arXiv:2411.06705 Table 1 (maximum companion mass suggested by RUWE 1.83)
