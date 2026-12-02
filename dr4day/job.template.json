@@ -1,5 +1,5 @@
 {
- "_note": "Release-day job for gaia-dr4-planet-yield (planets v0.1.0 + brown dwarfs v0.2.0 + Feng v0.3.0 job + the three Hipparcos-Gaia tests under v0.6.0, with the v0.7.0 DR4 column-name adapter, + the v0.8.0 Hubble FGS test). File as compete/gaia-dr4-planets/job.json on 2026-12-02 (any time after 03:30 UTC: the jobs sleep until 11:30 UTC if started up to 8 h early), set workdir to an empty folder of that run, and drop this _note. If the v0.8.0 commit did not land, use the v0.7.0 template (drop test_fgsgrade, test_job_fgs and the job_fgs step).",
+ "_note": "Release-day job for gaia-dr4-planet-yield (planets v0.1.0 + brown dwarfs v0.2.0 + Feng v0.3.0 job + the three Hipparcos-Gaia tests under v0.6.0, with the v0.7.0 DR4 column-name adapter, + the v0.8.x Hubble FGS test + the v0.9.0 upsilon Andromedae epoch-astrometry fit). File as compete/gaia-dr4-planets/job.json on 2026-12-02 (any time after 03:30 UTC: the jobs sleep until 11:30 UTC if started up to 8 h early), set workdir to an empty folder of that run, and drop this _note. The unit tests run LAST so that a failing test cannot stop the graders (every test already passed in the publish step). If v0.8.1 or v0.9.0 did not land, drop the job_fgs / job_ea steps and their tests.",
  "name": "gaia-dr4-planets-v1",
  "kind": "compete",
  "workdir": "<an empty folder in the DR4-day run>",
@@ -9,12 +9,13 @@
   "python -c \"import os,shutil; [shutil.copy2(os.path.join('/tmp/p', f), '/work/' + f) for f in os.listdir('/tmp/p') if f.endswith(('.py', '.csv', '.md'))]\""
  ],
  "run": [
-  "python -m unittest -v test_dr4names test_dr4tables test_job_hg test_planetgrade test_job_planets test_bdgrade test_job_bd test_fenggrade test_job_feng test_doograde test_xiaograde test_fgsgrade test_job_fgs",
   "python job_hg.py --data-dir /data --out-dir /out",
   "python job_fgs.py --data-dir /data --out-dir /out",
+  "python job_ea.py --data-dir /data --out-dir /out",
   "python job_feng.py --data-dir /data --out-dir /out",
   "python job_planets.py --data-dir /data --out-dir /out",
-  "python job_bd.py --data-dir /data --out-dir /out"
+  "python job_bd.py --data-dir /data --out-dir /out",
+  "python -m unittest -v test_dr4names test_dr4tables test_job_hg test_planetgrade test_job_planets test_bdgrade test_job_bd test_fenggrade test_job_feng test_doograde test_xiaograde test_fgsgrade test_job_fgs test_eafit test_job_ea"
  ],
  "network": true,
  "data_urls": [],
