@@ -1,0 +1,2 @@
+source_id,name,table,solution_id,combination_method,flag,m1,m1_lower,m1_upper,m1_ref,m2,m2_lower,m2_upper,exoplanet_candidate_hrd_proba,lowmass_candidate_hrd_proba,read_utc
+4792774797545800832,beta Pic,gaiadr4.nss_masses_supp,4329406001377116193,ORBITAL_M1,A,1.6244303,1.5270373,1.6901706,IsocLum_A0map_MHphot,0.008895142,0.0076778815,0.01075682,1.0,1.0,2026-12-02T22:05Z
