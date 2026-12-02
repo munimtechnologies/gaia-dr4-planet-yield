@@ -1,5 +1,12 @@
 # Gaia DR4 release day: what could be graded by hand (2026-12-02, 12:00-13:40 UTC)
 
+> **Corrected the same day (14:40-15:10 UTC): see CORRECTION-2026-12-02-supplementary-tables.md.** This pass read
+> only the main `nss_two_body_orbit` and `nss_multiple_orbits` tables. DR4's supplementary "bright source" tables
+> hold an orbit for upsilon Andromedae at planet d's period (**ups And d: FGS_REFUTED**, R = 0.38, not
+> NO_DR4_ORBIT as written below), a second HD 202206 row that makes its refutation hold under the strict rule, and a
+> seventh Xiao et al. host (pi Men b, CONSISTENT). The HIP 5763 result below is unchanged. The text below is kept as
+> written at 13:40 UTC; the grade table `results/dr4-by-hand-2026-12-02/grades.csv` and its test are the corrected record.
+
 Status of the pre-registered tests in this repository on the day Gaia DR4 opened. The release-day jobs
 (gaia-dr4-planets-v1 and siblings) were still queued; the ESA archive rate-limited every query (HTTP 429);
 the frozen by-hand fallback was run on the Gaia@ARI mirror instead. Raw rows, grades and a test that
@@ -45,31 +52,34 @@ inclination_error; the frozen Monte Carlo sigma comes with the job):
 | TOI-2295 c | 965.9 / 1018.1 | 16 / 6.6 | -0.29 | 5.39 / 4.85 | -0.29 |
 | HD 50554 b | 1223.1 / 1278.4 | 21 / 8.6 | -1.49 | 4.88 / 3.87 | -1.12 |
 | WASP-81 c* | 1296.7 / 1303.4 | 36 / 20.0 | -0.76 | 64 / 65.38 | 0.08 |
+| pi Men b (added 14:55 UTC, `nss_two_body_orbit_supp`) | 2088.79 / 2171.9 | 32.8 / 26.7 | -1.60 | 11.39 / 10.84 | -0.50 |
 
 \* Under the rules exactly as frozen these two are NO_THIELE_INNES (their closest-period DR4 row is an
 `Orbital` row, which in DR4 carries Campbell elements only); graded here on the catalogue's semi_major_axis
-and inclination. H2 (population): 0 of 4 (strict) or 0 of 6 beyond 2 sigma, so XIAO_INCLINATIONS_HOLD either
+and inclination. H2 (population): 0 of 5 (strict, pi Men b included) or 0 of 7 beyond 2 sigma, so XIAO_INCLINATIONS_HOLD either
 way. H3 (Rayleigh 15.8 deg vs isotropic), by-hand grid approximation: ln B about 2.1 on the strict four
-(INCONCLUSIVE, threshold ln 10 = 2.30) and about 3.2 on all six (COPLANAR_FAVOURED); the job's Monte Carlo
+(INCONCLUSIVE, threshold ln 10 = 2.30) and about 3.2 on the first six (COPLANAR_FAVOURED); the job's Monte Carlo
 sigmas decide. HD 73344 has only a 1.35-day OrbitalAlternativeAcceleration solution (OTHER_PERIOD); the other
-12 hosts have no orbit.
+11 hosts have no orbit in any of the four tables.
 
 ## Hubble FGS masses (AMENDMENT-2026-12-01-hst-fgs-masses.md)
 
-- **ups And: NO_DR4_ORBIT (c and d UNGRADED, OTHER_PERIOD).** No `nss_two_body_orbit` row. The only DR4
-  solution is an OrbitalAlternativeJerk in `nss_multiple_orbits` with P = 1.894041 d, a0 = 0.381 mas,
-  i = 72.6 deg, significance 5.2. Taken at face value it would be a 0.23 Msun companion on a 1.9-day orbit
-  (about 30 km/s in radial velocity), which three decades of radial velocities exclude; for this G = 3.97 star
-  it is not a companion. The frozen epoch-astrometry fit (job_ea.py) remains the test for c and d.
-- **HD 202206 B: FGS_REFUTED (by hand on Campbell elements; strict: ungraded, no Thiele-Innes).**
-  AstroSpectroSB1, P = 253.9 +- 1.6 d, a0 = 0.310 +- 0.038 mas, i = 121.3 +- 7.0 deg (folded 58.7 deg),
-  K1 = 0.571 km/s. R = a0 / a0_FGS = 0.310 / 1.399 = 0.22 (< 0.60). DR4 mass about 20 M_J, not 93.6.
+- **ups And: corrected to FGS_REFUTED (d), see the correction note.** Original 13:40 UTC text: NO_DR4_ORBIT (c and d
+  UNGRADED, OTHER_PERIOD). No `nss_two_body_orbit` row. The only DR4 solution [in the main tables] is an
+  OrbitalAlternativeJerk with P = 1.894041 d, a0 = 0.381 mas, i = 72.6 deg, significance 5.2. Taken at face value it
+  would be a 0.23 Msun companion on a 1.9-day orbit (about 30 km/s in radial velocity), which three decades of radial
+  velocities exclude; for this G = 3.97 star it is not a companion. [Corrected: `nss_two_body_orbit_supp` holds an
+  Orbital solution at 1247 +- 87 d, a0 = 0.533 +- 0.066 mas, i = 100.4 +- 7.9 deg: R = 0.38, **ups And d FGS_REFUTED**,
+  DR4 mass about 4 M_J against the FGS 10.25. c: still no orbit near 240.9 d.]
+- **HD 202206 B: FGS_REFUTED** (corrected: also under the strict rule, on the `nss_multiple_orbits`
+  OrbitalAlternativeJerk row, R = 0.266; the AstroSpectroSB1 row, P = 253.9 +- 1.6 d, a0 = 0.310 +- 0.038 mas,
+  i = 121.3 +- 7.0 deg (folded 58.7 deg), K1 = 0.571 km/s, gives R = 0.310 / 1.399 = 0.22). DR4 mass 20-24 M_J, not 93.6.
   HD 202206 c: no DR4 orbit. Mutual inclination: UNGRADED.
-- **HD 128311: NO_DR4_ORBIT.**
+- **HD 128311: NO_DR4_ORBIT** (all four tables).
 
-Frozen expectations (playbook, 2026-12-01) scored: Xiao 4-7 orbits (hit, 6); Xiao H2 HOLD (hit);
+Frozen expectations (playbook, 2026-12-01) scored: Xiao 4-7 orbits (hit, 7 after the correction); Xiao H2 HOLD (hit);
 Xiao H3 INCONCLUSIVE (strict hit, borderline); Do O supports HIP 5763 at about 7 M_J (hit);
-HD 202206 REFUTED (hit); ups And d "lean REFUTED" (neither: ungradable at catalogue level).
+HD 202206 REFUTED (hit); ups And d "lean REFUTED" (hit after the correction; "neither" at 13:40 UTC).
 
 ## Feng et al. 2022 masses: not done by hand (no Hipparcos cross-match table at ARI).
 
