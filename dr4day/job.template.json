@@ -1,5 +1,5 @@
 {
- "_note": "Release-day job for gaia-dr4-planet-yield (planets v0.1.0 + brown dwarfs v0.2.0 + Feng v0.3.0 job + the three Hipparcos-Gaia tests under v0.6.0, with the v0.7.0 DR4 column-name adapter). File as compete/gaia-dr4-planets/job.json on 2026-12-02 (any time after 03:30 UTC: the jobs sleep until 11:30 UTC if started up to 8 h early), set workdir to an empty folder of that run, and drop this _note. job_hg runs first because it is the smallest and most important. The unit tests now include test_dr4names (v0.7.0).",
+ "_note": "Release-day job for gaia-dr4-planet-yield (planets v0.1.0 + brown dwarfs v0.2.0 + Feng v0.3.0 job + the three Hipparcos-Gaia tests under v0.6.0, with the v0.7.0 DR4 column-name adapter, + the v0.8.0 Hubble FGS test). File as compete/gaia-dr4-planets/job.json on 2026-12-02 (any time after 03:30 UTC: the jobs sleep until 11:30 UTC if started up to 8 h early), set workdir to an empty folder of that run, and drop this _note. If the v0.8.0 commit did not land, use the v0.7.0 template (drop test_fgsgrade, test_job_fgs and the job_fgs step).",
  "name": "gaia-dr4-planets-v1",
  "kind": "compete",
  "workdir": "<an empty folder in the DR4-day run>",
@@ -9,8 +9,9 @@
   "python -c \"import os,shutil; [shutil.copy2(os.path.join('/tmp/p', f), '/work/' + f) for f in os.listdir('/tmp/p') if f.endswith(('.py', '.csv', '.md'))]\""
  ],
  "run": [
-  "python -m unittest -v test_dr4names test_dr4tables test_job_hg test_planetgrade test_job_planets test_bdgrade test_job_bd test_fenggrade test_job_feng test_doograde test_xiaograde",
+  "python -m unittest -v test_dr4names test_dr4tables test_job_hg test_planetgrade test_job_planets test_bdgrade test_job_bd test_fenggrade test_job_feng test_doograde test_xiaograde test_fgsgrade test_job_fgs",
   "python job_hg.py --data-dir /data --out-dir /out",
+  "python job_fgs.py --data-dir /data --out-dir /out",
   "python job_feng.py --data-dir /data --out-dir /out",
   "python job_planets.py --data-dir /data --out-dir /out",
   "python job_bd.py --data-dir /data --out-dir /out"
