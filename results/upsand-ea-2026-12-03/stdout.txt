@@ -1,0 +1,8 @@
+===== setup-01-python: python --version
+Python 3.12.15
+
+===== run-01-python: python -m unittest -v test_upsand_ea
+{"status": "UNGRADABLE", "headline": null, "planets": null, "mutual": null}
+
+===== run-02-python: python upsand_ea.py --out-dir /out
+{"status": "GRADED", "headline": "FGS_REFUTED", "planets": {"c": {"detected": false, "delta_chi2": 2.1537997235174373, "R_p2.5": 0.11636386275767613, "R_p50": 0.30361893530766687, "R_p97.5": 0.5466629014125091, "a0_mas": 0.09593540250205147, "inc_deg": 30.900480517884365, "mass_mj_from_a0": 2.138678831930807, "grade": "FGS_REFUTED"}, "d": {"detected": true, "delta_chi2": 50.3220287422419, "R_p2.5": 0.2714192982357098, "R_p50": 0.37981803921520635, "R_p97.5": 0.504643139980398, "a0_mas": 0.5089124972976541, "inc_deg": 95.37515579238364, "mass_mj_from_a0": 3.729130778671182, "grade": "FGS_REFUTED"}}, "mutual": {"grade": "MUTUAL_UNGRADED", "why": "both orbits must be detected"}}
