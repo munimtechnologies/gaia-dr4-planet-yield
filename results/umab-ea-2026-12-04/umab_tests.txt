@@ -1,0 +1,16 @@
+Running as unit: run-p1421510-i1413071.scope; invocation ID: 696487e6eb474e3487a6683378b514d5
+test_edge_on_prediction (test_umab_ea.ConfigTests.test_edge_on_prediction) ... ok
+test_engine_reconfigured_privately (test_umab_ea.ConfigTests.test_engine_reconfigured_privately) ... ok
+test_mass_round_trip (test_umab_ea.ConfigTests.test_mass_round_trip) ... ok
+test_zm01_limit (test_umab_ea.ConfigTests.test_zm01_limit) ... ok
+test_brown_dwarf_and_rv_inconsistent (test_umab_ea.GradeTests.test_brown_dwarf_and_rv_inconsistent) ... ok
+test_detected_branch (test_umab_ea.GradeTests.test_detected_branch) ... ok
+test_gates (test_umab_ea.GradeTests.test_gates) ... ok
+test_upper_limit_branch (test_umab_ea.GradeTests.test_upper_limit_branch) ... ok
+test_no_signal_gives_upper_limit (test_umab_ea.SyntheticRecoveryTests.test_no_signal_gives_upper_limit) ... ok
+test_recovers_injected_orbit (test_umab_ea.SyntheticRecoveryTests.test_recovers_injected_orbit) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.946s
+
+OK

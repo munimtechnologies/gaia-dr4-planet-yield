@@ -1,0 +1,2 @@
+Running as unit: run-p1421603-i1423527.scope; invocation ID: fd1762a08fd44cbb84e2ba9aa32e7496
+{"status": "GRADED", "headline": "MEASURED", "detected": true, "delta_chi2": 68.84107283057658, "mass_mj_p50": 2.3599228643724466, "inc_folded_p50": 65.87487306158776, "nature": "PLANET", "rv_check": "CONSISTENT"}

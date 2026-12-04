@@ -1,0 +1,22 @@
+Running as unit: run-p1420617-i1416247.scope; invocation ID: 1354d2885ec84721a6bc2ecd5def07fb
+test_fetch_gives_up_cleanly (test_epseri_ea.EndToEnd.test_fetch_gives_up_cleanly) ... ok
+test_main_with_fake_download (test_epseri_ea.EndToEnd.test_main_with_fake_download) ... ok
+test_observations_and_transits (test_epseri_ea.EndToEnd.test_observations_and_transits) ... ok
+test_campbell_round_trip (test_epseri_ea.HandNumbers.test_campbell_round_trip) ... ok
+test_circular_kepler (test_epseri_ea.HandNumbers.test_circular_kepler) ... ok
+test_fold (test_epseri_ea.HandNumbers.test_fold) ... ok
+test_mass_round_trip (test_epseri_ea.HandNumbers.test_mass_round_trip) ... ok
+test_period_constants (test_epseri_ea.HandNumbers.test_period_constants) ... ok
+test_predicted_orbit_sizes (test_epseri_ea.HandNumbers.test_predicted_orbit_sizes) ... ok
+test_reference_inclination (test_epseri_ea.HandNumbers.test_reference_inclination) ... ok
+test_extra_noise_absorbed_by_jitter (test_epseri_ea.Recovery.test_extra_noise_absorbed_by_jitter) ... ok
+test_gates (test_epseri_ea.Recovery.test_gates) ... ok
+test_hubble_world_refutes_primary (test_epseri_ea.Recovery.test_hubble_world_refutes_primary) ... ok
+test_llop_sayson_world_is_confirmed (test_epseri_ea.Recovery.test_llop_sayson_world_is_confirmed) ... ok
+test_no_signal_refuted_by_upper_limit (test_epseri_ea.Recovery.test_no_signal_refuted_by_upper_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.381s
+
+OK
+{"status": "GRADED", "headline": "CONFIRMED", "detected": true, "mass_mj_p50": 0.9226013147274914, "inc_folded_p50": 42.77133486457292, "references": {"llop-sayson-2026": {"z_mass": 0.2172453834679521, "mass_grade": "CONSISTENT", "z_inc": 0.12179360928634207, "inc_grade": "CONSISTENT", "verdict": "CONFIRMED"}, "thompson-2025": {"z_mass": -0.7716365128799992, "mass_grade": "CONSISTENT", "z_inc": 0.5003025382395777, "inc_grade": "CONSISTENT", "verdict": "CONFIRMED"}, "benedict-2006-fgs": {"z_mass": -2.6127778011617604, "mass_grade": "TENSION", "z_inc": 3.285548145957468, "inc_grade": "INCONSISTENT", "verdict": "REFUTED"}, "llop-sayson-2021": {"z_mass": 2.4940734641382205, "mass_grade": "TENSION", "z_inc": -1.3910043040718507, "inc_grade": "CONSISTENT", "verdict": "TENSION"}}}

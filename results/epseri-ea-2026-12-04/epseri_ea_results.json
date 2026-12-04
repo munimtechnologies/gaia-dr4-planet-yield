@@ -1,0 +1,880 @@
+{
+ "version": "0.18.0",
+ "source_id": "5164707970261890560",
+ "started_utc": "2026-12-04T02:05:36Z",
+ "references": {
+  "llop-sayson-2026": {
+   "cite": "Llop-Sayson et al. 2026, arXiv:2609.19131, Table 2 (no imaging)",
+   "mass_mj": [
+    0.913,
+    0.0435
+   ],
+   "inc_deg": [
+    42.28,
+    3.98
+   ],
+   "node_deg": -165.13
+  },
+  "thompson-2025": {
+   "cite": "Thompson et al. 2025, AJ (Revised mass and orbit of eps Eri b)",
+   "mass_mj": [
+    1.0,
+    0.1
+   ],
+   "inc_deg": [
+    40.0,
+    5.5
+   ]
+  },
+  "benedict-2006-fgs": {
+   "cite": "Benedict et al. 2006, AJ 132, 2206 (HST FGS)",
+   "mass_mj": [
+    1.55,
+    0.24
+   ],
+   "inc_deg": [
+    30.1,
+    3.8
+   ]
+  },
+  "llop-sayson-2021": {
+   "cite": "Llop-Sayson et al. 2021, AJ 162, 181 (arXiv:2108.02305)",
+   "mass_mj": [
+    0.66,
+    0.105
+   ],
+   "inc_deg": [
+    78.81,
+    25.9
+   ]
+  }
+ },
+ "primary": "llop-sayson-2026",
+ "m_star": 0.82,
+ "plx_ref_mas": 310.5773,
+ "a0_pred_ls26_mas": 1.1597749301055302,
+ "a0_pred_fgs_mass_mas": 1.9679778122752871,
+ "download": {
+  "url": "https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=5164707970261890560&RELEASE=Gaia+DR4&FORMAT=csv&DATA_STRUCTURE=DATAMODEL_STANDARD&VALID_DATA=false",
+  "log": [
+   {
+    "round": 0,
+    "url": "https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=5164707970261890560&RELEASE=Gaia+DR4&FORMAT=csv&DATA_STRUCTURE=DATAMODEL_STANDARD&VALID_DATA=false",
+    "bytes": 151693,
+    "rows": 71,
+    "obs": 589,
+    "why": null
+   }
+  ]
+ },
+ "observation_info": {
+  "n_rows_expanded": 710,
+  "columns": {
+   "time": "obs_time_tcb",
+   "w": "centroid_pos_al",
+   "err": "centroid_pos_error_al",
+   "psi": "scan_pos_angle",
+   "pf": "parallax_factor_al",
+   "transit": "transit_id",
+   "use": "used_by_agis_al"
+  },
+  "all_columns": [
+   "ac_rate",
+   "agis_source_excess_noise",
+   "blended",
+   "calculated_pos_ac",
+   "ccd_proc_flags",
+   "centroid_pos_ac",
+   "centroid_pos_al",
+   "centroid_pos_error_ac",
+   "centroid_pos_error_al",
+   "colour_factor_ac",
+   "colour_factor_al",
+   "dec0",
+   "g_class",
+   "g_mag",
+   "gates",
+   "ipd_error_ac",
+   "ipd_error_al",
+   "mu",
+   "multipeak",
+   "nu_eff_error",
+   "nu_eff_used_in_astrometry",
+   "obs_time_bary_corr",
+   "obs_time_tcb",
+   "parallax_factor_ac",
+   "parallax_factor_al",
+   "ra0",
+   "scan_pos_angle",
+   "solution_id",
+   "source_dist_to_last_ci",
+   "source_id",
+   "sub_pixel_coord",
+   "transit_acq_flags",
+   "transit_id",
+   "transit_proc_flags",
+   "used_by_agis_ac",
+   "used_by_agis_al",
+   "zeta"
+  ],
+  "n_obs": 589,
+  "n_not_used_by_agis": 121,
+  "n_non_finite_or_sentinel": 0,
+  "scan_angle_unit": "deg"
+ },
+ "n_transits": 67,
+ "n_ccd_observations": 589,
+ "time_span_jd": [
+  2457016.521480318,
+  2458865.914023777
+ ],
+ "models": {
+  "EA": {
+   "model": "EA",
+   "n_points": 67,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "A",
+    "B",
+    "F",
+    "G"
+   ],
+   "ephemeris": {
+    "period_d": 2658.2895,
+    "ecc": 0.0,
+    "tperi_jd": 2457936.875
+   },
+   "jitter_mas": 0.32630246261185947,
+   "chi2": 57.999999999944265,
+   "dof": 58,
+   "median_sigma_mas": 0.146558288578814,
+   "values": {
+    "ra_offset_mas": 0.10874716102009652,
+    "dec_offset_mas": -0.21399145854866286,
+    "parallax_mas": 310.71791010631614,
+    "pmra_mas_yr": -974.7481795777907,
+    "pmdec_mas_yr": 20.027713304524944,
+    "A": 1.6830338097946336,
+    "B": -0.29937171269195506,
+    "F": -0.060327346757020894,
+    "G": 0.8394797130189602
+   },
+   "errors": {
+    "ra_offset_mas": 0.09096972220761876,
+    "dec_offset_mas": 0.06473000238853611,
+    "parallax_mas": 0.10358768463348517,
+    "pmra_mas_yr": 0.1670839421716234,
+    "pmdec_mas_yr": 0.14035504368041055,
+    "A": 0.12031562434520361,
+    "B": 0.15022018338973825,
+    "F": 0.2841891433907076,
+    "G": 0.3223097602533308
+   },
+   "mode": "absolute",
+   "planet_b": {
+    "thiele_innes_mas": [
+     1.6830338097946336,
+     -0.29937171269195506,
+     -0.060327346757020894,
+     0.8394797130189602
+    ],
+    "thiele_innes_err_mas": [
+     0.12031562434520361,
+     0.15022018338973825,
+     0.2841891433907076,
+     0.3223097602533308
+    ],
+    "delta_chi2": 210.5773019839755,
+    "a0_mas": 1.7254285698612744,
+    "inc_deg": 62.06217091905228,
+    "inc_folded_deg": 62.06217091905228,
+    "node_mod180_deg": 165.7463661756334,
+    "omega_star_deg": 188.84020234880035,
+    "mass_mj": 1.3587642895634038,
+    "a0_pred_ls26_mas": 1.1597749301055302,
+    "mc": {
+     "a0": {
+      "p2.5": 1.518425837498976,
+      "p16": 1.6365502206413192,
+      "p50": 1.7597535544758534,
+      "p84": 1.8837118043686178,
+      "p97.5": 2.008604550072183
+     },
+     "inc": {
+      "p2.5": 36.478344160072325,
+      "p16": 50.40220181053994,
+      "p50": 63.17392685880188,
+      "p84": 74.66388930389061,
+      "p97.5": 85.55719325872282
+     },
+     "inc_folded": {
+      "p2.5": 36.478344160072325,
+      "p16": 50.40220181053994,
+      "p50": 63.17392685880188,
+      "p84": 74.65991341772693,
+      "p97.5": 84.95917274666778
+     },
+     "node": {
+      "p2.5": 2.650810024628542,
+      "p16": 154.76082749693438,
+      "p50": 164.4650053896391,
+      "p84": 172.12045222730796,
+      "p97.5": 177.88566706733496
+     },
+     "mass_mj": {
+      "p2.5": 1.1955997067496522,
+      "p16": 1.2887031607715569,
+      "p50": 1.385824064736033,
+      "p84": 1.4835548205849851,
+      "p97.5": 1.5820373172204718
+     }
+    }
+   },
+   "status": "FITTED"
+  },
+  "EA_acc": {
+   "model": "EA_acc",
+   "n_points": 67,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "acc_ra_mas_yr2",
+    "acc_dec_mas_yr2",
+    "A",
+    "B",
+    "F",
+    "G"
+   ],
+   "ephemeris": {
+    "period_d": 2658.2895,
+    "ecc": 0.0,
+    "tperi_jd": 2457936.875
+   },
+   "jitter_mas": 0.3304774260367146,
+   "chi2": 55.99999999996701,
+   "dof": 56,
+   "median_sigma_mas": 0.146558288578814,
+   "values": {
+    "ra_offset_mas": 0.7386888452706799,
+    "dec_offset_mas": 0.6048896549283853,
+    "parallax_mas": 310.7063105090697,
+    "pmra_mas_yr": -974.7594883076006,
+    "pmdec_mas_yr": 20.033848980624427,
+    "acc_ra_mas_yr2": -0.35134708890867916,
+    "acc_dec_mas_yr2": -0.4560645064552862,
+    "A": 0.799262758940884,
+    "B": -0.975839872401389,
+    "F": -0.09471304692941374,
+    "G": 0.8520413521084471
+   },
+   "errors": {
+    "ra_offset_mas": 1.1749020164942656,
+    "dec_offset_mas": 1.0106285575411607,
+    "parallax_mas": 0.10633976833329549,
+    "pmra_mas_yr": 0.17033438838068168,
+    "pmdec_mas_yr": 0.142036531320127,
+    "acc_ra_mas_yr2": 0.6456623847678657,
+    "acc_dec_mas_yr2": 0.560754627372241,
+    "A": 1.1079977115012578,
+    "B": 1.2892517425092027,
+    "F": 0.2903368833909287,
+    "G": 0.3265950428972186
+   },
+   "mode": "absolute",
+   "planet_b": {
+    "thiele_innes_mas": [
+     0.799262758940884,
+     -0.975839872401389,
+     -0.09471304692941374,
+     0.8520413521084471
+    ],
+    "thiele_innes_err_mas": [
+     1.1079977115012578,
+     1.2892517425092027,
+     0.2903368833909287,
+     0.3265950428972186
+    ],
+    "delta_chi2": 9.041402469035667,
+    "a0_mas": 1.471767063021165,
+    "inc_deg": 74.23313957320528,
+    "inc_folded_deg": 74.23313957320528,
+    "node_mod180_deg": 119.54672438995122,
+    "omega_star_deg": 212.36913904300275,
+    "mass_mj": 1.1588278249380695,
+    "a0_pred_ls26_mas": 1.1597749301055302,
+    "mc": {
+     "a0": {
+      "p2.5": 0.7989556583118091,
+      "p16": 1.2185323048392573,
+      "p50": 1.9413818989412372,
+      "p84": 2.917218471113875,
+      "p97.5": 4.029210982822765
+     },
+     "inc": {
+      "p2.5": 43.84990839484976,
+      "p16": 64.30317766125769,
+      "p50": 81.79377666432424,
+      "p84": 99.04494819200237,
+      "p97.5": 121.95214664012883
+     },
+     "inc_folded": {
+      "p2.5": 41.73616637223757,
+      "p16": 61.38814871880045,
+      "p50": 76.93978922175624,
+      "p84": 85.98331075378711,
+      "p97.5": 89.35662555706004
+     },
+     "node": {
+      "p2.5": 8.386348825191407,
+      "p16": 56.08239946541558,
+      "p50": 103.21661277363607,
+      "p84": 141.0737383521167,
+      "p97.5": 172.97338287443134
+     },
+     "mass_mj": {
+      "p2.5": 0.6288166302195084,
+      "p16": 0.9592895122500384,
+      "p50": 1.5290279315586233,
+      "p84": 2.2989651284761834,
+      "p97.5": 3.1774494776269906
+     }
+    }
+   },
+   "status": "FITTED"
+  },
+  "EA_P737": {
+   "model": "EA_P737",
+   "n_points": 67,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "A",
+    "B",
+    "F",
+    "G"
+   ],
+   "ephemeris": {
+    "period_d": 2691.8925,
+    "ecc": 0.0,
+    "tperi_jd": 2457936.875
+   },
+   "jitter_mas": 0.3261699440669654,
+   "chi2": 57.999999999882036,
+   "dof": 58,
+   "median_sigma_mas": 0.146558288578814,
+   "values": {
+    "ra_offset_mas": 0.11357715766044874,
+    "dec_offset_mas": -0.2438879053334928,
+    "parallax_mas": 310.71777783464745,
+    "pmra_mas_yr": -974.7611840503517,
+    "pmdec_mas_yr": 20.02949518594006,
+    "A": 1.7084886070604575,
+    "B": -0.30248215241855547,
+    "F": -0.0651555228452283,
+    "G": 0.8638864263050792
+   },
+   "errors": {
+    "ra_offset_mas": 0.09239616831816819,
+    "dec_offset_mas": 0.06538908992970988,
+    "parallax_mas": 0.10356616526856655,
+    "pmra_mas_yr": 0.17214056372434902,
+    "pmdec_mas_yr": 0.14492724671983223,
+    "A": 0.12210198606930547,
+    "B": 0.1524269783083789,
+    "F": 0.29294465472219827,
+    "G": 0.3321919623778
+   },
+   "mode": "absolute",
+   "planet_b": {
+    "thiele_innes_mas": [
+     1.7084886070604575,
+     -0.30248215241855547,
+     -0.0651555228452283,
+     0.8638864263050792
+    ],
+    "thiele_innes_err_mas": [
+     0.12210198606930547,
+     0.1524269783083789,
+     0.29294465472219827,
+     0.3321919623778
+    ],
+    "delta_chi2": 210.7562947635684,
+    "a0_mas": 1.7522229356334764,
+    "inc_deg": 61.68631343393799,
+    "inc_folded_deg": 61.68631343393799,
+    "node_mod180_deg": 165.60317163293718,
+    "omega_star_deg": 189.125657163972,
+    "mass_mj": 1.3683675760533442,
+    "a0_pred_ls26_mas": 1.1695281363493593,
+    "mc": {
+     "a0": {
+      "p2.5": 1.5416997009525293,
+      "p16": 1.6632558318000759,
+      "p50": 1.788489839597821,
+      "p84": 1.9151714540072464,
+      "p97.5": 2.044745819541358
+     },
+     "inc": {
+      "p2.5": 35.63011517711314,
+      "p16": 49.8328928030994,
+      "p50": 62.84656285257197,
+      "p84": 74.50385243084928,
+      "p97.5": 85.55127417806358
+     },
+     "inc_folded": {
+      "p2.5": 35.63011517711314,
+      "p16": 49.8328928030994,
+      "p50": 62.84656285257197,
+      "p84": 74.5011472264583,
+      "p97.5": 84.95179528230273
+     },
+     "node": {
+      "p2.5": 2.777486193217459,
+      "p16": 154.2290754112646,
+      "p50": 164.29743930109132,
+      "p84": 172.07214681357016,
+      "p97.5": 177.8746675483919
+     },
+     "mass_mj": {
+      "p2.5": 1.2038096185774072,
+      "p16": 1.2988202747931759,
+      "p50": 1.3967202651184332,
+      "p84": 1.4957670147993118,
+      "p97.5": 1.5970912052270405
+     }
+    }
+   },
+   "status": "FITTED"
+  },
+  "EA_ecc": {
+   "model": "EA_ecc",
+   "n_points": 67,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "A",
+    "B",
+    "F",
+    "G"
+   ],
+   "ephemeris": {
+    "period_d": 2658.2895,
+    "ecc": 0.044,
+    "tperi_jd": 2458885.53
+   },
+   "jitter_mas": 0.3254715841087751,
+   "chi2": 57.99999999987522,
+   "dof": 58,
+   "median_sigma_mas": 0.146558288578814,
+   "values": {
+    "ra_offset_mas": 0.1584726142419024,
+    "dec_offset_mas": -0.302335091730487,
+    "parallax_mas": 310.7139768747503,
+    "pmra_mas_yr": -974.7678049730545,
+    "pmdec_mas_yr": 20.07886590011961,
+    "A": -1.1907089305570633,
+    "B": 0.8665328863054995,
+    "F": -1.2294453484843268,
+    "G": -0.32668884449697266
+   },
+   "errors": {
+    "ra_offset_mas": 0.0919234462396993,
+    "dec_offset_mas": 0.06303008523415309,
+    "parallax_mas": 0.10344519238878645,
+    "pmra_mas_yr": 0.17274582331286414,
+    "pmdec_mas_yr": 0.14527688073074588,
+    "A": 0.23468615789006098,
+    "B": 0.25856185421626826,
+    "F": 0.21525676307600827,
+    "G": 0.26160903411322045
+   },
+   "mode": "absolute",
+   "planet_b": {
+    "thiele_innes_mas": [
+     -1.1907089305570633,
+     0.8665328863054995,
+     -1.2294453484843268,
+     -0.32668884449697266
+    ],
+    "thiele_innes_err_mas": [
+     0.23468615789006098,
+     0.25856185421626826,
+     0.21525676307600827,
+     0.26160903411322045
+    ],
+    "delta_chi2": 211.70237342518362,
+    "a0_mas": 1.7623661566451039,
+    "inc_deg": 62.079399929054546,
+    "inc_folded_deg": 62.079399929054546,
+    "node_mod180_deg": 164.3433379529508,
+    "omega_star_deg": 321.5595779016767,
+    "mass_mj": 1.3878837312784706,
+    "a0_pred_ls26_mas": 1.1597749301055302,
+    "mc": {
+     "a0": {
+      "p2.5": 1.550194543280119,
+      "p16": 1.6740180981492885,
+      "p50": 1.7995373579204013,
+      "p84": 1.935178620472909,
+      "p97.5": 2.0741587276656244
+     },
+     "inc": {
+      "p2.5": 35.22575783551921,
+      "p16": 49.87176534627705,
+      "p50": 63.23348306344177,
+      "p84": 74.65430700771405,
+      "p97.5": 85.79323945067858
+     },
+     "inc_folded": {
+      "p2.5": 35.22575783551921,
+      "p16": 49.87176534627705,
+      "p50": 63.23348306344177,
+      "p84": 74.65430700771405,
+      "p97.5": 85.14296123967296
+     },
+     "node": {
+      "p2.5": 4.124719707304797,
+      "p16": 153.8915338815641,
+      "p50": 163.44185559552363,
+      "p84": 171.1492587690971,
+      "p97.5": 177.3880961372037
+     },
+     "mass_mj": {
+      "p2.5": 1.2206378923539836,
+      "p16": 1.3182374554973104,
+      "p50": 1.4171886675596883,
+      "p84": 1.5241364667480166,
+      "p97.5": 1.633735196937105
+     }
+    }
+   },
+   "status": "FITTED"
+  },
+  "EA_per_ccd": {
+   "model": "EA on single-CCD observations (sensitivity)",
+   "n_points": 589,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "A",
+    "B",
+    "F",
+    "G"
+   ],
+   "ephemeris": {
+    "period_d": 2658.2895,
+    "ecc": 0.0,
+    "tperi_jd": 2457936.875
+   },
+   "jitter_mas": 0.5340719849722761,
+   "chi2": 579.9999999992519,
+   "dof": 580,
+   "median_sigma_mas": 0.5205144,
+   "values": {
+    "ra_offset_mas": 0.09080986934291432,
+    "dec_offset_mas": -0.23212711741980274,
+    "parallax_mas": 310.6705249606446,
+    "pmra_mas_yr": -974.8126291318964,
+    "pmdec_mas_yr": 20.07774889006216,
+    "A": 1.672098610472902,
+    "B": -0.27211200456767004,
+    "F": -0.13234789090417154,
+    "G": 0.9536157306122464
+   },
+   "errors": {
+    "ra_offset_mas": 0.0651877610148761,
+    "dec_offset_mas": 0.045797648927144156,
+    "parallax_mas": 0.07233335771988156,
+    "pmra_mas_yr": 0.11974270694799025,
+    "pmdec_mas_yr": 0.09915858617862086,
+    "A": 0.0842689491929418,
+    "B": 0.10612066973898182,
+    "F": 0.2001263196378845,
+    "G": 0.2298541433252781
+   },
+   "mode": "absolute",
+   "planet_b": {
+    "thiele_innes_mas": [
+     1.672098610472902,
+     -0.27211200456767004,
+     -0.13234789090417154,
+     0.9536157306122464
+    ],
+    "thiele_innes_err_mas": [
+     0.0842689491929418,
+     0.10612066973898182,
+     0.2001263196378845,
+     0.2298541433252781
+    ],
+    "delta_chi2": 426.8740525081382,
+    "a0_mas": 1.7269673089712825,
+    "inc_deg": 58.495088838029915,
+    "inc_folded_deg": 58.495088838029915,
+    "node_mod180_deg": 163.7881757560548,
+    "omega_star_deg": 193.16490342794543,
+    "mass_mj": 1.3599773156138744,
+    "a0_pred_ls26_mas": 1.1597749301055302,
+    "mc": {
+     "a0": {
+      "p2.5": 1.5727013787098836,
+      "p16": 1.6562409430965328,
+      "p50": 1.7438730057329124,
+      "p84": 1.8345238036699127,
+      "p97.5": 1.9246930892953937
+     },
+     "inc": {
+      "p2.5": 38.58696504651464,
+      "p16": 49.53070743931616,
+      "p50": 59.26411880207434,
+      "p84": 67.88180050771096,
+      "p97.5": 75.89848790095863
+     },
+     "inc_folded": {
+      "p2.5": 38.58696504651464,
+      "p16": 49.53070743931616,
+      "p50": 59.26411880207434,
+      "p84": 67.88180050771096,
+      "p97.5": 75.89848790095863
+     },
+     "node": {
+      "p2.5": 140.60432998195645,
+      "p16": 157.19320084999242,
+      "p50": 163.57810452554472,
+      "p84": 170.12623233868095,
+      "p97.5": 176.31309824199747
+     },
+     "mass_mj": {
+      "p2.5": 1.2383770161557361,
+      "p16": 1.3042243304861247,
+      "p50": 1.3733046441231207,
+      "p84": 1.4447724076179504,
+      "p97.5": 1.5158684058844507
+     }
+    }
+   },
+   "status": "FITTED"
+  }
+ },
+ "grading": {
+  "rules": "PREREG-2026-12-03-eps-eri-b-epoch-mass.md",
+  "mode": "absolute",
+  "detected": true,
+  "delta_chi2": 210.5773019839755,
+  "mass_mj_p50": 1.385824064736033,
+  "mass_mj_sigma": 0.09742582990671411,
+  "mass_mj_p97.5": 1.5820373172204718,
+  "inc_folded_p50": 63.17392685880188,
+  "inc_folded_sigma": 12.128855803593492,
+  "references": {
+   "llop-sayson-2026": {
+    "z_mass": 4.431505790822746,
+    "mass_grade": "INCONSISTENT",
+    "z_inc": 1.6367920106689622,
+    "inc_grade": "CONSISTENT",
+    "verdict": "REFUTED"
+   },
+   "thompson-2025": {
+    "z_mass": 2.763525168571504,
+    "mass_grade": "TENSION",
+    "z_inc": 1.7400945267036743,
+    "inc_grade": "CONSISTENT",
+    "verdict": "TENSION"
+   },
+   "benedict-2006-fgs": {
+    "z_mass": -0.6338329348529465,
+    "mass_grade": "CONSISTENT",
+    "z_inc": 2.602156618241596,
+    "inc_grade": "TENSION",
+    "verdict": "TENSION"
+   },
+   "llop-sayson-2021": {
+    "z_mass": 5.067300177378277,
+    "mass_grade": "INCONSISTENT",
+    "z_inc": -0.546729498768615,
+    "inc_grade": "CONSISTENT",
+    "verdict": "REFUTED"
+   }
+  },
+  "headline": "REFUTED",
+  "status": "GRADED"
+ },
+ "reported_only_grades": {
+  "EA_acc": {
+   "rules": "PREREG-2026-12-03-eps-eri-b-epoch-mass.md",
+   "mode": "absolute",
+   "detected": false,
+   "delta_chi2": 9.041402469035667,
+   "mass_mj_p50": 1.5290279315586233,
+   "mass_mj_sigma": 0.6698378081130725,
+   "mass_mj_p97.5": 3.1774494776269906,
+   "inc_folded_p50": 76.93978922175624,
+   "inc_folded_sigma": 12.297581017493329,
+   "references": {
+    "llop-sayson-2026": {
+     "mass_upper_limit_mj": 3.1774494776269906,
+     "verdict": "INCONCLUSIVE"
+    },
+    "thompson-2025": {
+     "mass_upper_limit_mj": 3.1774494776269906,
+     "verdict": "INCONCLUSIVE"
+    },
+    "benedict-2006-fgs": {
+     "mass_upper_limit_mj": 3.1774494776269906,
+     "verdict": "INCONCLUSIVE"
+    },
+    "llop-sayson-2021": {
+     "mass_upper_limit_mj": 3.1774494776269906,
+     "verdict": "INCONCLUSIVE"
+    }
+   },
+   "headline": "INCONCLUSIVE",
+   "status": "GRADED"
+  },
+  "EA_P737": {
+   "rules": "PREREG-2026-12-03-eps-eri-b-epoch-mass.md",
+   "mode": "absolute",
+   "detected": true,
+   "delta_chi2": 210.7562947635684,
+   "mass_mj_p50": 1.3967202651184332,
+   "mass_mj_sigma": 0.098473370003068,
+   "mass_mj_p97.5": 1.5970912052270405,
+   "inc_folded_p50": 62.84656285257197,
+   "inc_folded_sigma": 12.334127211679451,
+   "references": {
+    "llop-sayson-2026": {
+     "z_mass": 4.493311532149661,
+     "mass_grade": "INCONSISTENT",
+     "z_inc": 1.5868812972229025,
+     "inc_grade": "CONSISTENT",
+     "verdict": "REFUTED"
+    },
+    "thompson-2025": {
+     "z_mass": 2.8267297674045193,
+     "mass_grade": "TENSION",
+     "z_inc": 1.691731515390733,
+     "inc_grade": "CONSISTENT",
+     "verdict": "TENSION"
+    },
+    "benedict-2006-fgs": {
+     "z_mass": -0.5908631065278378,
+     "mass_grade": "CONSISTENT",
+     "z_inc": 2.5372684813709,
+     "inc_grade": "TENSION",
+     "verdict": "TENSION"
+    },
+    "llop-sayson-2021": {
+     "z_mass": 5.117840342106769,
+     "mass_grade": "INCONSISTENT",
+     "z_inc": -0.556470488756982,
+     "inc_grade": "CONSISTENT",
+     "verdict": "REFUTED"
+    }
+   },
+   "headline": "REFUTED",
+   "status": "GRADED"
+  },
+  "EA_ecc": {
+   "rules": "PREREG-2026-12-03-eps-eri-b-epoch-mass.md",
+   "mode": "absolute",
+   "detected": true,
+   "delta_chi2": 211.70237342518362,
+   "mass_mj_p50": 1.4171886675596883,
+   "mass_mj_sigma": 0.1029495056253531,
+   "mass_mj_p97.5": 1.633735196937105,
+   "inc_folded_p50": 63.23348306344177,
+   "inc_folded_sigma": 12.3912708307185,
+   "references": {
+    "llop-sayson-2026": {
+     "z_mass": 4.511251829132225,
+     "mass_grade": "INCONSISTENT",
+     "z_inc": 1.6099783737242073,
+     "inc_grade": "CONSISTENT",
+     "verdict": "REFUTED"
+    },
+    "thompson-2025": {
+     "z_mass": 2.9067899048752266,
+     "mass_grade": "TENSION",
+     "z_inc": 1.713756592749163,
+     "inc_grade": "CONSISTENT",
+     "verdict": "TENSION"
+    },
+    "benedict-2006-fgs": {
+     "z_mass": -0.5085660932572096,
+     "mass_grade": "CONSISTENT",
+     "z_inc": 2.556428552187912,
+     "inc_grade": "TENSION",
+     "verdict": "TENSION"
+    },
+    "llop-sayson-2021": {
+     "z_mass": 5.149204010624394,
+     "mass_grade": "INCONSISTENT",
+     "z_inc": -0.5425172905282725,
+     "inc_grade": "CONSISTENT",
+     "verdict": "REFUTED"
+    }
+   },
+   "headline": "REFUTED",
+   "status": "GRADED"
+  },
+  "EA_per_ccd": {
+   "rules": "PREREG-2026-12-03-eps-eri-b-epoch-mass.md",
+   "mode": "absolute",
+   "detected": true,
+   "delta_chi2": 426.8740525081382,
+   "mass_mj_p50": 1.3733046441231207,
+   "mass_mj_sigma": 0.07027403856591286,
+   "mass_mj_p97.5": 1.5158684058844507,
+   "inc_folded_p50": 59.26411880207434,
+   "inc_folded_sigma": 9.175546534197402,
+   "references": {
+    "llop-sayson-2026": {
+     "z_mass": 5.569459533828127,
+     "mass_grade": "INCONSISTENT",
+     "z_inc": 1.6981482274908506,
+     "inc_grade": "CONSISTENT",
+     "verdict": "REFUTED"
+    },
+    "thompson-2025": {
+     "z_mass": 3.0542934588404584,
+     "mass_grade": "INCONSISTENT",
+     "z_inc": 1.800773047976991,
+     "inc_grade": "CONSISTENT",
+     "verdict": "REFUTED"
+    },
+    "benedict-2006-fgs": {
+     "z_mass": -0.7065641714877677,
+     "mass_grade": "CONSISTENT",
+     "z_inc": 2.936587202508029,
+     "inc_grade": "TENSION",
+     "verdict": "TENSION"
+    },
+    "llop-sayson-2021": {
+     "z_mass": 5.645622076912253,
+     "mass_grade": "INCONSISTENT",
+     "z_inc": -0.711347141685438,
+     "inc_grade": "CONSISTENT",
+     "verdict": "REFUTED"
+    }
+   },
+   "headline": "REFUTED",
+   "status": "GRADED"
+  }
+ },
+ "status": "GRADED"
+}

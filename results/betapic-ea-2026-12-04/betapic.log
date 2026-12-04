@@ -1,0 +1,2 @@
+Running as unit: run-p1421067-i1419984.scope; invocation ID: 4f69655782da4723bc8fbba4d42de5a8
+{"status": "GRADED", "planets": {"c": {"detected": true, "snr": 6.2559272326104445, "mass_mj": 9.011422904138449, "mass_err_mj": 1.4557635316724495, "z_vs_gravity_rv": 0.07414667439156455, "grade": "CONSISTENT"}, "b": {"detected": false, "snr": 1.1781465675069125, "mass_mj": 22.90147414975397, "mass_err_mj": 19.684172020329413, "grade": "NOT_DETECTED"}}, "b_precise": false}

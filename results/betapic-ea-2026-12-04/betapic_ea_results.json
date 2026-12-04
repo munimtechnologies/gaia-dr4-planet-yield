@@ -1,0 +1,608 @@
+{
+ "version": "0.15.0",
+ "source_id": "4792774797545800832",
+ "started_utc": "2026-12-04T02:06:30Z",
+ "gravity_elements": {
+  "c": {
+   "a_au": 2.68,
+   "e": 0.32,
+   "i_deg": 88.95,
+   "omega_deg": 66.0,
+   "Omega_deg": 31.06,
+   "tau": 0.724
+  },
+  "b": {
+   "a_au": 9.93,
+   "e": 0.103,
+   "i_deg": 89.0,
+   "omega_deg": 199.3,
+   "Omega_deg": 31.79,
+   "tau": 0.719
+  }
+ },
+ "reference_masses_mj": {
+  "c": [
+   8.89,
+   0.75
+  ],
+  "b": [
+   11.9,
+   2.99
+  ]
+ },
+ "other_masses_mj": {
+  "Brandt et al. 2021 (Hipparcos-Gaia + RV + imaging)": {
+   "b": "9.3 +2.6 -2.5",
+   "c": "8.3 +- 1.0"
+  },
+  "Lacour et al. 2021 (GRAVITY + RV)": {
+   "b": "11.90 +2.93 -3.04",
+   "c": "8.89 +- 0.75"
+  }
+ },
+ "m_star": 1.75,
+ "plx_dr4": 51.32857920556586,
+ "periods_d": {
+  "b": 8591.042195177515,
+  "c": 1208.433340235305
+ },
+ "download": {
+  "url": "https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=4792774797545800832&RELEASE=Gaia+DR4&FORMAT=csv&DATA_STRUCTURE=DATAMODEL_STANDARD&VALID_DATA=false",
+  "log": [
+   {
+    "round": 0,
+    "url": "https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=4792774797545800832&RELEASE=Gaia+DR4&FORMAT=csv&DATA_STRUCTURE=DATAMODEL_GAIA&VALID_DATA=false",
+    "error": "[Errno 104] Connection reset by peer"
+   },
+   {
+    "round": 0,
+    "url": "https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=4792774797545800832&RELEASE=Gaia+DR4&FORMAT=csv&DATA_STRUCTURE=INDIVIDUAL&VALID_DATA=false",
+    "error": "HTTP Error 500: 500"
+   },
+   {
+    "round": 0,
+    "url": "https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE=EPOCH_ASTROMETRY&ID=4792774797545800832&RELEASE=Gaia+DR4&FORMAT=csv&DATA_STRUCTURE=DATAMODEL_STANDARD&VALID_DATA=false",
+    "bytes": 172745,
+    "rows": 82,
+    "obs": 669,
+    "why": null
+   }
+  ]
+ },
+ "observation_info": {
+  "n_rows_expanded": 820,
+  "columns": {
+   "time": "obs_time_tcb",
+   "w": "centroid_pos_al",
+   "err": "centroid_pos_error_al",
+   "psi": "scan_pos_angle",
+   "pf": "parallax_factor_al",
+   "transit": "transit_id",
+   "use": "used_by_agis_al"
+  },
+  "all_columns": [
+   "ac_rate",
+   "agis_source_excess_noise",
+   "blended",
+   "calculated_pos_ac",
+   "ccd_proc_flags",
+   "centroid_pos_ac",
+   "centroid_pos_al",
+   "centroid_pos_error_ac",
+   "centroid_pos_error_al",
+   "colour_factor_ac",
+   "colour_factor_al",
+   "dec0",
+   "g_class",
+   "g_mag",
+   "gates",
+   "ipd_error_ac",
+   "ipd_error_al",
+   "mu",
+   "multipeak",
+   "nu_eff_error",
+   "nu_eff_used_in_astrometry",
+   "obs_time_bary_corr",
+   "obs_time_tcb",
+   "parallax_factor_ac",
+   "parallax_factor_al",
+   "ra0",
+   "scan_pos_angle",
+   "solution_id",
+   "source_dist_to_last_ci",
+   "source_id",
+   "sub_pixel_coord",
+   "transit_acq_flags",
+   "transit_id",
+   "transit_proc_flags",
+   "used_by_agis_ac",
+   "used_by_agis_al",
+   "zeta"
+  ],
+  "n_obs": 669,
+  "n_not_used_by_agis": 151,
+  "n_non_finite_or_sentinel": 0,
+  "scan_angle_unit": "deg"
+ },
+ "n_transits": 76,
+ "n_ccd_observations": 669,
+ "time_span_jd": [
+  2456964.838590479,
+  2458852.612596014
+ ],
+ "models": {
+  "J": {
+   "model": "J",
+   "n_points": 76,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "k_b",
+    "k_c"
+   ],
+   "ephemeris": {
+    "b": {
+     "period_d": 8591.042195177515,
+     "ecc": 0.103,
+     "tperi_jd": 2465177.4593383325
+    },
+    "c": {
+     "period_d": 1208.433340235305,
+     "ecc": 0.32,
+     "tperi_jd": 2459875.4057383304
+    }
+   },
+   "jitter_mas": 0.3418127653129286,
+   "chi2": 68.99999999989578,
+   "dof": 69,
+   "median_sigma_mas": 0.13829400318717802,
+   "values": {
+    "ra_offset_mas": -0.3171957070073232,
+    "dec_offset_mas": -0.3060429988640809,
+    "parallax_mas": 51.32837450273064,
+    "pmra_mas_yr": 5.340768358271946,
+    "pmdec_mas_yr": 84.59878476761108,
+    "k_b": 0.012281105471885365,
+    "k_c": 0.004892536029699997
+   },
+   "errors": {
+    "ra_offset_mas": 0.21879117761571815,
+    "dec_offset_mas": 0.20327139142945372,
+    "parallax_mas": 0.0644266013275962,
+    "pmra_mas_yr": 0.7298823720743259,
+    "pmdec_mas_yr": 1.183678546812,
+    "k_b": 0.01042408967661259,
+    "k_c": 0.000782064088628867
+   },
+   "mode": "absolute",
+   "delta_chi2_k_b": 1.38802933455095,
+   "delta_chi2_k_c": 39.136625539714885,
+   "masses": {
+    "c": {
+     "k": 0.004892536029699997,
+     "k_err": 0.000782064088628867,
+     "snr": 6.2559272326104445,
+     "mass_mj": 9.011422904138449,
+     "mass_err_mj": 1.4557635316724495,
+     "a0_mas": 0.67302015395233
+    },
+    "b": {
+     "k": 0.012281105471885365,
+     "k_err": 0.01042408967661259,
+     "snr": 1.1781465675069125,
+     "mass_mj": 22.90147414975397,
+     "mass_err_mj": 19.684172020329413,
+     "a0_mas": 6.259590930809571
+    }
+   },
+   "status": "FITTED"
+  },
+  "J_acc": {
+   "model": "J_acc",
+   "n_points": 76,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "acc_ra_mas_yr2",
+    "acc_dec_mas_yr2",
+    "k_b",
+    "k_c"
+   ],
+   "ephemeris": {
+    "b": {
+     "period_d": 8591.042195177515,
+     "ecc": 0.103,
+     "tperi_jd": 2465177.4593383325
+    },
+    "c": {
+     "period_d": 1208.433340235305,
+     "ecc": 0.32,
+     "tperi_jd": 2459875.4057383304
+    }
+   },
+   "jitter_mas": 0.34205909955151703,
+   "chi2": 66.9999999999186,
+   "dof": 67,
+   "median_sigma_mas": 0.13829400318717802,
+   "values": {
+    "ra_offset_mas": -0.066370796196525,
+    "dec_offset_mas": -0.052859740710898134,
+    "parallax_mas": 51.32430466633347,
+    "pmra_mas_yr": 4.723325421622345,
+    "pmdec_mas_yr": 83.60165429369022,
+    "acc_ra_mas_yr2": -0.06499921303548756,
+    "acc_dec_mas_yr2": -0.08074945331016849,
+    "k_b": 0.0034935214472950806,
+    "k_c": 0.004759687338590102
+   },
+   "errors": {
+    "ra_offset_mas": 0.29450978901789365,
+    "dec_offset_mas": 0.27512982482571047,
+    "parallax_mas": 0.06478363856814477,
+    "pmra_mas_yr": 0.8595441387360204,
+    "pmdec_mas_yr": 1.3920494642577894,
+    "acc_ra_mas_yr2": 0.06456903535162116,
+    "acc_dec_mas_yr2": 0.06994331375232453,
+    "k_b": 0.012260518193589873,
+    "k_c": 0.0007897891301783844
+   },
+   "mode": "absolute",
+   "delta_chi2_k_b": 0.08119124022449853,
+   "delta_chi2_k_c": 36.319055476041044,
+   "masses": {
+    "c": {
+     "k": 0.004759687338590102,
+     "k_err": 0.0007897891301783844,
+     "snr": 6.026529306012433,
+     "mass_mj": 8.765562461133799,
+     "mass_err_mj": 1.469156923213031,
+     "a0_mas": 0.6547454093208368
+    },
+    "b": {
+     "k": 0.0034935214472950806,
+     "k_err": 0.012260518193589873,
+     "snr": 0.28494076613512037,
+     "mass_mj": 6.456314104501093,
+     "mass_err_mj": 22.738147626065913,
+     "a0_mas": 1.7806226986763183
+    }
+   },
+   "status": "FITTED"
+  },
+  "J_P1221": {
+   "model": "J_P1221",
+   "n_points": 76,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "k_b",
+    "k_c"
+   ],
+   "ephemeris": {
+    "b": {
+     "period_d": 8591.042195177515,
+     "ecc": 0.103,
+     "tperi_jd": 2465177.4593383325
+    },
+    "c": {
+     "period_d": 1221.0,
+     "ecc": 0.32,
+     "tperi_jd": 2459884.504
+    }
+   },
+   "jitter_mas": 0.3439975926905068,
+   "chi2": 68.99999999988178,
+   "dof": 69,
+   "median_sigma_mas": 0.13829400318717802,
+   "values": {
+    "ra_offset_mas": -0.23840183807440907,
+    "dec_offset_mas": -0.23631817336145078,
+    "parallax_mas": 51.32743761471895,
+    "pmra_mas_yr": 5.074207852989264,
+    "pmdec_mas_yr": 84.16509086784737,
+    "k_b": 0.008459251153280382,
+    "k_c": 0.004964749502100782
+   },
+   "errors": {
+    "ra_offset_mas": 0.22637287256818975,
+    "dec_offset_mas": 0.20981493506077709,
+    "parallax_mas": 0.06477429086856708,
+    "pmra_mas_yr": 0.7578867533192167,
+    "pmdec_mas_yr": 1.2290044537893527,
+    "k_b": 0.010823168292075419,
+    "k_c": 0.0008056322137333177
+   },
+   "mode": "absolute",
+   "delta_chi2_k_b": 0.6108787465858825,
+   "delta_chi2_k_c": 37.97703326284977,
+   "masses": {
+    "c": {
+     "k": 0.004964749502100782,
+     "k_err": 0.0008056322137333177,
+     "snr": 6.162550873051639,
+     "mass_mj": 9.145094490179584,
+     "mass_err_mj": 1.499600378527421,
+     "a0_mas": 0.6829538819857214
+    },
+    "b": {
+     "k": 0.008459251153280382,
+     "k_err": 0.010823168292075419,
+     "snr": 0.7815873249863567,
+     "mass_mj": 15.714921232398652,
+     "mass_err_mj": 20.279743456731556,
+     "a0_mas": 4.311619334410399
+    }
+   },
+   "status": "FITTED"
+  },
+  "C_acc": {
+   "model": "C_acc",
+   "n_points": 76,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "acc_ra_mas_yr2",
+    "acc_dec_mas_yr2",
+    "k_c"
+   ],
+   "ephemeris": {
+    "b": {
+     "period_d": 8591.042195177515,
+     "ecc": 0.103,
+     "tperi_jd": 2465177.4593383325
+    },
+    "c": {
+     "period_d": 1208.433340235305,
+     "ecc": 0.32,
+     "tperi_jd": 2459875.4057383304
+    }
+   },
+   "jitter_mas": 0.3393080834427865,
+   "chi2": 67.99999999986207,
+   "dof": 68,
+   "median_sigma_mas": 0.13829400318717802,
+   "values": {
+    "ra_offset_mas": 0.013588862081274355,
+    "dec_offset_mas": 0.02016617374938111,
+    "parallax_mas": 51.32700605526462,
+    "pmra_mas_yr": 4.4786014723374,
+    "pmdec_mas_yr": 83.20516873276901,
+    "acc_ra_mas_yr2": -0.07299589837722031,
+    "acc_dec_mas_yr2": -0.08831877476273337,
+    "k_c": 0.00483852431922945
+   },
+   "errors": {
+    "ra_offset_mas": 0.08989911478996192,
+    "dec_offset_mas": 0.09929326576704803,
+    "parallax_mas": 0.0635990181117341,
+    "pmra_mas_yr": 0.038391524995041955,
+    "pmdec_mas_yr": 0.041535192377024875,
+    "acc_ra_mas_yr2": 0.05763897559920908,
+    "acc_dec_mas_yr2": 0.06420795739682165,
+    "k_c": 0.0007339240869405319
+   },
+   "mode": "absolute",
+   "delta_chi2_k_c": 43.46338771795551,
+   "masses": {
+    "c": {
+     "k": 0.00483852431922945,
+     "k_err": 0.0007339240869405319,
+     "snr": 6.592676824928222,
+     "mass_mj": 8.911456581955042,
+     "mass_err_mj": 1.3668565954240992,
+     "a0_mas": 0.6655902710704362
+    }
+   },
+   "status": "FITTED"
+  },
+  "F_c_b": {
+   "model": "F_c_b",
+   "n_points": 76,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "k_b",
+    "A_c",
+    "B_c",
+    "F_c",
+    "G_c"
+   ],
+   "ephemeris": {
+    "b": {
+     "period_d": 8591.042195177515,
+     "ecc": 0.103,
+     "tperi_jd": 2465177.4593383325
+    },
+    "c": {
+     "period_d": 1208.433340235305,
+     "ecc": 0.32,
+     "tperi_jd": 2459875.4057383304
+    }
+   },
+   "jitter_mas": 0.339878345791201,
+   "chi2": 65.99999999988782,
+   "dof": 66,
+   "median_sigma_mas": 0.13829400318717802,
+   "values": {
+    "ra_offset_mas": -0.6052381288018633,
+    "dec_offset_mas": -0.5638619761596804,
+    "parallax_mas": 51.33862425467681,
+    "pmra_mas_yr": 6.163921470677586,
+    "pmdec_mas_yr": 85.9306426559715,
+    "k_b": 0.023927738148565414,
+    "A_c": -0.35529770849934916,
+    "B_c": -0.21695864909912654,
+    "F_c": 0.49194419930514033,
+    "G_c": 0.17170173752207646
+   },
+   "errors": {
+    "ra_offset_mas": 0.2802422037947051,
+    "dec_offset_mas": 0.2625960477582491,
+    "parallax_mas": 0.06592514953831488,
+    "pmra_mas_yr": 0.8929684378769218,
+    "pmdec_mas_yr": 1.449971065193239,
+    "k_b": 0.012736412323137266,
+    "A_c": 0.10229305458678362,
+    "B_c": 0.08547299872204239,
+    "F_c": 0.11523434120701224,
+    "G_c": 0.09937409163877493
+   },
+   "mode": "absolute",
+   "delta_chi2_k_b": 3.5294665815383723,
+   "masses": {
+    "b": {
+     "k": 0.023927738148565414,
+     "k_err": 0.012736412323137266,
+     "snr": 1.878687462488767,
+     "mass_mj": 45.14923373895524,
+     "mass_err_mj": 24.633626486721266,
+     "a0_mas": 12.195795651492988
+    }
+   },
+   "free_c": {
+    "thiele_innes_mas": [
+     -0.35529770849934916,
+     -0.21695864909912654,
+     0.49194419930514033,
+     0.17170173752207646
+    ],
+    "a0_mas": 0.6633600573882511,
+    "inc_deg": 84.03548844893075,
+    "node_mod180_deg": 23.962447545325755,
+    "omega_star_deg": 231.51776448178737,
+    "a0_p16_p50_p84": [
+     0.5800182936530542,
+     0.680030499043532,
+     0.782101304648986
+    ],
+    "inc_p16_p50_p84": [
+     76.82736978025623,
+     84.1604060512777,
+     91.38359157810484
+    ],
+    "node_p16_p50_p84": [
+     15.866575175295965,
+     24.20740077984811,
+     32.773452234572126
+    ],
+    "gravity": {
+     "a_au": 2.68,
+     "e": 0.32,
+     "i_deg": 88.95,
+     "omega_deg": 66.0,
+     "Omega_deg": 31.06,
+     "tau": 0.724
+    },
+    "mass_mj_from_a0": 8.881452000331848
+   },
+   "status": "FITTED"
+  },
+  "J_per_ccd": {
+   "model": "J on single-CCD observations (sensitivity)",
+   "n_points": 669,
+   "parameters": [
+    "ra_offset_mas",
+    "dec_offset_mas",
+    "parallax_mas",
+    "pmra_mas_yr",
+    "pmdec_mas_yr",
+    "k_b",
+    "k_c"
+   ],
+   "ephemeris": {
+    "b": {
+     "period_d": 8591.042195177515,
+     "ecc": 0.103,
+     "tperi_jd": 2465177.4593383325
+    },
+    "c": {
+     "period_d": 1208.433340235305,
+     "ecc": 0.32,
+     "tperi_jd": 2459875.4057383304
+    }
+   },
+   "jitter_mas": 0.48935392461812466,
+   "chi2": 661.9999999998724,
+   "dof": 662,
+   "median_sigma_mas": 0.5190425,
+   "values": {
+    "ra_offset_mas": -0.371100660304708,
+    "dec_offset_mas": -0.3518444905824789,
+    "parallax_mas": 51.3013084966835,
+    "pmra_mas_yr": 5.62378473801537,
+    "pmdec_mas_yr": 85.08549633692172,
+    "k_b": 0.016433366469040978,
+    "k_c": 0.004358839310485852
+   },
+   "errors": {
+    "ra_offset_mas": 0.14659766658245624,
+    "dec_offset_mas": 0.1354786801843569,
+    "parallax_mas": 0.041437102975177206,
+    "pmra_mas_yr": 0.48628937851476606,
+    "pmdec_mas_yr": 0.7875879698533753,
+    "k_b": 0.006929147236466737,
+    "k_c": 0.0005062544312666599
+   },
+   "mode": "absolute",
+   "delta_chi2_k_b": 5.624624071036465,
+   "delta_chi2_k_c": 74.13171418331592,
+   "masses": {
+    "c": {
+     "k": 0.004358839310485852,
+     "k_err": 0.0005062544312666599,
+     "snr": 8.609977594823098,
+     "mass_mj": 8.024118601664345,
+     "mass_err_mj": 0.946089226846095,
+     "a0_mas": 0.5996045171641872
+    },
+    "b": {
+     "k": 0.016433366469040978,
+     "k_err": 0.006929147236466737,
+     "snr": 2.371628991018607,
+     "mass_mj": 30.75737255667721,
+     "mass_err_mj": 13.196101629834523,
+     "a0_mas": 8.37596842953318
+    }
+   },
+   "status": "FITTED"
+  }
+ },
+ "grading": {
+  "rules": "PREREG-2026-12-02-beta-pic-epoch-masses.md",
+  "planets": {
+   "c": {
+    "detected": true,
+    "snr": 6.2559272326104445,
+    "mass_mj": 9.011422904138449,
+    "mass_err_mj": 1.4557635316724495,
+    "z_vs_gravity_rv": 0.07414667439156455,
+    "grade": "CONSISTENT"
+   },
+   "b": {
+    "detected": false,
+    "snr": 1.1781465675069125,
+    "mass_mj": 22.90147414975397,
+    "mass_err_mj": 19.684172020329413,
+    "grade": "NOT_DETECTED"
+   }
+  },
+  "b_mass_beats_gravity_rv_precision": false,
+  "status": "GRADED"
+ },
+ "status": "GRADED"
+}

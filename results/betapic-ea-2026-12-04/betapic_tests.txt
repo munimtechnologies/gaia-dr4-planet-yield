@@ -1,0 +1,21 @@
+Running as unit: run-p1421063-i1419983.scope; invocation ID: a922b0dab9ba422584f8a34ca67035b3
+test_free_c_orbit_recovers_gravity_geometry (test_betapic_ea.FitTests.test_free_c_orbit_recovers_gravity_geometry) ... ok
+test_joint_model_recovers_truth (test_betapic_ea.FitTests.test_joint_model_recovers_truth) ... ok
+test_negative_k_c_flags_convention (test_betapic_ea.FitTests.test_negative_k_c_flags_convention) ... ok
+test_parallax_mismatch_ungradable (test_betapic_ea.FitTests.test_parallax_mismatch_ungradable) ... ok
+test_campbell_roundtrip (test_betapic_ea.OrbitTests.test_campbell_roundtrip) ... ok
+test_kepler_hand (test_betapic_ea.OrbitTests.test_kepler_hand) ... ok
+test_masses_hand (test_betapic_ea.OrbitTests.test_masses_hand) ... ok
+test_periods_hand (test_betapic_ea.OrbitTests.test_periods_hand) ... ok
+test_thiele_innes_hand (test_betapic_ea.OrbitTests.test_thiele_innes_hand) ... ok
+test_datalink_csv (test_betapic_ea.ReadTests.test_datalink_csv) ... ok
+test_fetch_retries_next_source (test_betapic_ea.ReadTests.test_fetch_retries_next_source) ... ok
+test_main_offline_too_few (test_betapic_ea.ReadTests.test_main_offline_too_few) ... ok
+test_split_array (test_betapic_ea.ReadTests.test_split_array) ... ok
+test_time_units (test_betapic_ea.ReadTests.test_time_units) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.132s
+
+OK
+{"status": "UNGRADABLE", "planets": null, "b_precise": null}
