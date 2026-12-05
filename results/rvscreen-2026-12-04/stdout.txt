@@ -1,0 +1,9 @@
+===== run-01-python: python gate.py
+GATE_OPEN e961ed1cecf8347f05e700e8004affbaa90d208c 2026-12-04T07:39:46-05:00
+
+===== run-02-python: python -m unittest -v test_rvscreen_ea
+{"status": "GRADED", "hosts": 1, "validation": {"n_pairs": 1, "rule": "median |z| <= 1.00 and at least 75% within |z| <= 2, with >= 5 pairs", "status": "INSUFFICIENT"}, "null_test": {"n_hosts": 1, "n_false_detections": 0, "rule": "false-detection rate <= 0.02", "rate": 0.0, "status": "PASS"}, "n_measured": 1, "n_measured_new": 0, "headline": "UNVALIDATED"}
+{"status": "GRADED", "hosts": 1, "validation": {"n_pairs": 0, "rule": "median |z| <= 1.00 and at least 75% within |z| <= 2, with >= 5 pairs", "status": "INSUFFICIENT"}, "null_test": {"n_hosts": 1, "n_false_detections": 0, "rule": "false-detection rate <= 0.02", "rate": 0.0, "status": "PASS"}, "n_measured": 1, "n_measured_new": 1, "headline": "UNVALIDATED"}
+
+===== run-03-python: python rvscreen_ea.py --out-dir /out
+{"status": "GRADED", "hosts": 119, "validation": {"n_pairs": 37, "rule": "median |z| <= 1.00 and at least 75% within |z| <= 2, with >= 5 pairs", "median_abs_z": 0.47531380031929144, "frac_within_2": 0.9459459459459459, "status": "PASS"}, "null_test": {"n_hosts": 84, "n_false_detections": 6, "rule": "false-detection rate <= 0.02", "rate": 0.07142857142857142, "status": "FAIL"}, "n_measured": 64, "n_measured_new": 19, "headline": "UNVALIDATED"}

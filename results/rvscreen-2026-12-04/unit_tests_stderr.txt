@@ -1,0 +1,22 @@
+test_dpac_covered_path (test_rvscreen_ea.EndToEndTests.test_dpac_covered_path) ... ok
+test_new_planet_path (test_rvscreen_ea.EndToEndTests.test_new_planet_path) ... ok
+test_circular_recovery (test_rvscreen_ea.FitTests.test_circular_recovery) ... ok
+test_eccentric_recovery (test_rvscreen_ea.FitTests.test_eccentric_recovery) ... ok
+test_too_few_points (test_rvscreen_ea.FitTests.test_too_few_points) ... ok
+test_two_planets_and_null (test_rvscreen_ea.FitTests.test_two_planets_and_null) ... ok
+test_null_gate (test_rvscreen_ea.GateTests.test_null_gate) ... ok
+test_validation_gate (test_rvscreen_ea.GateTests.test_validation_gate) ... ok
+test_measured (test_rvscreen_ea.GradeTests.test_measured) ... ok
+test_nature (test_rvscreen_ea.GradeTests.test_nature) ... ok
+test_ungradable (test_rvscreen_ea.GradeTests.test_ungradable) ... ok
+test_upper_limit (test_rvscreen_ea.GradeTests.test_upper_limit) ... ok
+test_csv_checks (test_rvscreen_ea.HelperTests.test_csv_checks) ... ok
+test_gaia_id (test_rvscreen_ea.HelperTests.test_gaia_id) ... ok
+test_norm_tp (test_rvscreen_ea.HelperTests.test_norm_tp) ... ok
+test_null_period (test_rvscreen_ea.SelectionTests.test_null_period) ... ok
+test_select (test_rvscreen_ea.SelectionTests.test_select) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.356s
+
+OK
