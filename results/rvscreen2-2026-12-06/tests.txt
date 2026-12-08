@@ -1,0 +1,13 @@
+test_acceleration_removes_long_period_false_detection (test_rvscreen2_ea.AccelerationTests.test_acceleration_removes_long_period_false_detection) ... ok
+test_seen_and_blind_arms (test_rvscreen2_ea.EndToEndTests.test_seen_and_blind_arms) ... ok
+test_headline (test_rvscreen2_ea.GateTests.test_headline) ... ok
+test_null_gate_arm (test_rvscreen2_ea.GateTests.test_null_gate_arm) ... ok
+test_all_eligible (test_rvscreen2_ea.NullPeriodTests.test_all_eligible) ... ok
+test_range (test_rvscreen2_ea.NullPeriodTests.test_range) ... ok
+test_threshold_and_acceleration (test_rvscreen2_ea.SelectionTests.test_threshold_and_acceleration) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 20.742s
+
+OK
+{"status": "GRADED", "hosts": {"seen": 1, "blind": 1}, "done": {"seen": 1, "blind": 1}, "validation": {"n_pairs": 1, "rule": "median |z| <= 1.00 and at least 75% within |z| <= 2, with >= 5 pairs", "status": "INSUFFICIENT"}, "null_gates": {"seen": {"arm": "seen", "n_pairs": 6, "n_stars": 1, "n_false_detections": 0, "rule": "false-detection rate <= 0.02 over >= 30 (star, null period) pairs", "status": "INSUFFICIENT"}, "blind": {"arm": "blind", "n_pairs": 6, "n_stars": 1, "n_false_detections": 0, "rule": "false-detection rate <= 0.02 over >= 30 (star, null period) pairs", "status": "INSUFFICIENT"}}, "n_measured": 1, "n_measured_new": 0, "headline": "UNVALIDATED"}
